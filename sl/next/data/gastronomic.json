@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "Chicken-Momos",
+    "name": "Chicken Momos",
+    "image": "Chicken_Momos.png",
+    "description": "Indian rustic food emphasizes fresh, locally sourced ingredients and simple cooking techniques, often highlighting traditional flavors passed down through generations."
+  },
+  {
+    "slug": "Cholla-Masala",
+    "name": "Cholla Masala",
+    "image": "Cholla_Masala.png",
+    "description": "Discover the power of traditional Indian ingredients in boosting your immunity naturally. Rooted in Ayurveda and regional wisdom, these recipes blend taste and health for everyday wellness."
+  },
+  {
+    "slug": "Dal-Makhani",
+    "name": "Dal Makhani",
+    "image": "Dal_Makhani.png",
+    "description": "Promote a healthy heart the Indian way with wholesome recipes crafted to support cardiovascular wellness. Enjoy the richness of Indian cuisine with ingredients that are as good for your heart as they are for your taste buds."
+  },
+  {
+    "slug": "Hot-Sour-Chutney",
+    "name": "Hot Sour Chutney",
+    "image": "Hot_Sour_Chutney.png",
+    "description": "Achieve your fitness goals with flavorful and nutritious Indian recipes tailored for weight loss. These meals are light, satisfying, and crafted to support fat-burning and portion control—without giving up on taste."
+  },
+  {
+    "slug": "Kadhai-Paneer",
+    "name": "Kadhai Paneer",
+    "image": "Kadhai_Paneer.png",
+    "description": "Indian gluten-free diet recipes focus on naturally gluten-free ingredients like rice, lentils, chickpea flour, millet, and fresh vegetables, offering a rich blend of spices and regional flavors suitable for gluten-sensitive individuals."
+  },
+  {
+    "slug": "Multi-Purpose-Gravy",
+    "name": "Multi Purpose Gravy",
+    "image": "Multi_Purpose_Gravy.png",
+    "description": "Indian lactose-free desserts are made without dairy products like milk, cream, or ghee, using plant-based alternatives and naturally dairy-free ingredients to create traditional sweets that are safe for lactose-intolerant individuals."
+  },
+  {
+    "slug": "Paneer-Butter-Masala",
+    "name": "Paneer Butter Masala",
+    "image": "Paneer_Butter_Masala.png",
+    "description": "Indian eatable raw foods are natural, unprocessed ingredients like fruits, vegetables, nuts, seeds, and certain sprouted legumes, often consumed for their high nutritional value and digestive benefits in holistic diets."
+  },
+  {
+    "slug": "Paneer-Handi",
+    "name": "Paneer Handi",
+    "image": "Paneer_Handi.png",
+    "description": "Indian healthy meals combine balanced nutrition with traditional flavors, emphasizing whole grains, legumes, vegetables, and spices to support wellness without compromising on taste."
+  },
+  {
+    "slug": "Pav-Bhaji",
+    "name": "Pav Bhaji",
+    "image": "Pav_Bhaji.png",
+    "description": "Indian kids' lunch box ideas focus on fun, tasty, and nutritious meals that are easy to eat, balanced in nutrients, and appeal to young taste buds, ensuring energy and concentration through the school day."
+  },
+  {
+    "slug": "Veg-Fried-Rice",
+    "name": "Veg Fried Rice",
+    "image": "Veg_Fried_Rice.png",
+    "description": "Creamy tomato-based paneer curry."
+  },
+  {
+    "slug": "Vegetable-Biryani",
+    "name": "Vegetable Biryani",
+    "image": "Vegetable_Biryani.png",
+    "description": "Indian quick and easy meals are simple, time-saving dishes made with minimal ingredients and effort—perfect for busy schedules without compromising on authentic flavor."
+  },
+  {
+    "slug": "Vegetable-Chowmein",
+    "name": "Vegetable Chowmein",
+    "image": "Vegetable_Chowmein.png",
+    "description": "Indian healthy salads are nutrient-rich, flavorful combinations of fresh vegetables, sprouts, fruits, herbs, and spices that promote wellness and complement traditional meals."
+  },
+  {
+    "slug": "Vegetable-Manchurian",
+    "name": "Vegetable Manchurian",
+    "image": "Vegetable_Manchurian.png",
+    "description": "Soups from around the world reflect diverse culinary traditions—ranging from light broths to hearty stews—made with local ingredients, cultural spices, and traditional cooking methods."
+  },
+  {
+    "slug": "Vegetable-Momos",
+    "name": "Vegetable Momos",
+    "image": "Vegetable_Momos.png",
+    "description": "Soups from around the world reflect diverse culinary traditions—ranging from light broths to hearty stews—made with local ingredients, cultural spices, and traditional cooking methods."
+  },
+  {
+    "slug": "Veg-Fried-Rice-Duplicate",
+    "name": "Veg Fried Rice",
+    "image": "veg-fried_rice.png",
+    "description": "Soups from around the world reflect diverse culinary traditions—ranging from light broths to hearty stews—made with local ingredients, cultural spices, and traditional cooking methods."
+  }
+]

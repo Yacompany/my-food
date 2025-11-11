@@ -1,0 +1,1431 @@
+[
+  {
+    "label": "Braj",
+    "slug": "Braj",
+    "title":"Braj.png",
+    "state": "Uttar-Pradesh",
+    "description": "Braj cuisine is deeply rooted in Indian rustic food traditions, emphasizing the use of fresh, locally sourced ingredients and simple, time-honored cooking methods. The dishes reflect the cultural richness of the Braj region, often prepared with minimal spices yet full of authentic flavor. They are hearty, wholesome, and comforting—evoking a strong sense of tradition and home. Passed down through generations, Braj’s food heritage beautifully balances simplicity with taste, making it an integral part of India’s culinary identity.",
+    "foods": [
+      {
+      "img": "Bedmi_puri.jpg",
+      "title": "Bedmi puri (fried bread with lentil Jen Alling)"
+      },
+      {
+      "img": "Dubkiwale_Aloo.jpg",
+      "title": "Dubkiwale Aloo (POTATO curry)"
+      },
+      {
+        "img": "mathura_Hing_Kauhori.jpg",
+        "title": "Mathura Hing Kachori"
+      },
+      {
+        "img": "Agra_Petha.jpg",
+        "title": "Agra Petha"
+      },
+      {
+        "img": "Malai_Ghewar_kheer_mohan.jpg",
+        "title": "Malai Ghewar and kheer mohan"
+      },
+      {
+        "img": "Vrindaran_Dahi_Arbl.jpg",
+        "title": "Vrindaran Dahi Arbi"
+      }
+    ]
+  },
+  {
+    "label": "Awadhi",
+    "slug": "Awadhi",
+     "title":"Awadhi.png",
+    "state": "Uttar-Pradesh",
+    "description": "Awadhi cuisine, originating from the royal kitchens of Lucknow, is renowned for its rich flavors, slow-cooking techniques (dum pukht), and refined use of aromatic spices. It beautifully blends Mughal influences with local traditions, resulting in dishes that are both elegant and deeply flavorful. From fragrant biryanis and tender kebabs to creamy kormas and rich breads, Awadhi food is known for its royal touch and elaborate preparation methods. Every dish reflects a legacy of sophistication, hospitality, and culinary artistry, making Awadhi cuisine one of India’s most celebrated food traditions.",
+    "foods": [
+      {
+      "img": "tehri.jpg",
+      "title": "Tehri"
+      },
+      {
+        "img": "Galouti_Kebab.webp",
+        "title": "Galouti Kebab"
+      },
+      {
+        "img": "Shami_Kebab.jpg",
+        "title": "Shami Kebab"
+      },
+      {
+        "img": "Khuska.jpg",
+        "title": "Khuska"
+      },
+      {
+        "img": "nihari.jpg",
+        "title": "Nihari"
+      },
+      {
+        "img": "Morgh_Awadhi_korma.jpg",
+        "title": "Morgh Awadhi korma"
+      },
+      {
+        "img": "Sheermal.jpg",
+        "title": "Sheermal"
+      },
+      {
+        "img": "Taftaan.jpg",
+        "title": "Taftaan"
+      },
+      {
+        "img": "Nimona.webp",
+        "title": "Nimonaa"
+      },
+      {
+        "img": "Zarda.jpg",
+        "title": "Zarda"
+      }
+    ]
+  },
+  {
+    "label": "Kannauji",
+    "slug": "Kannauji",
+    "title":"Kannuji.png",
+    "state": "Uttar-Pradesh",
+    "description": "Kannauji cuisine comes from Kannauj, a historic city in Uttar Pradesh, India, known as the 'perfume capital of India' because of its traditional attar (perfume) industry. The food culture of Kannauj is deeply influenced by Mughlai, Awadhi, and North Indian traditions, reflecting its royal and cultural heritage.",
+    "foods": [
+      {
+      "img": "Nimona.webp",
+      "title": "Nimona"
+      },
+      {
+        "img": "Sag_paita.jpg",
+        "title": "Sag paita"
+      },
+      {
+        "img": "Petha.jpg",
+        "title": "Petha"
+      },
+      {
+        "img": "Peda.jpg",
+        "title": "Peda"
+      },
+      {
+        "img": "Balushahi.jpg",
+        "title": "Balushahi"
+      },
+      {
+        "img": "Malpua.jpg",
+        "title": "Malpua"
+      },
+      {
+        "img": "Khurchan.jpg",
+        "title": "Khurchan"
+      }
+    ]
+  },
+  {
+    "label": "Kaurvi",
+    "slug": "Kaurvi",
+    "title":"Kaurvi.png",
+    "state": "Uttar-Pradesh",
+    "description": "Kaurvi cuisine comes from the Kaurvi (or Kauravi) belt of western Uttar Pradesh, mainly around Meerut, Muzaffarnagar, Saharanpur, and adjoining regions. It is rooted in the rustic food traditions of Jats, Gujjars, and other local communities, influenced by both Mughlai and North Indian rural cooking styles.",
+    "foods": [
+      {
+      "img": "Butter_chicken.jpg",
+      "title": "Butter chicken"
+      },
+      {
+        "img": "Tandoori_chiken.jpg",
+        "title": "Tandoori chicken"
+      },
+      {
+        "img": "Kadhi.jpg",
+        "title": "Kadhi"
+      },
+      {
+        "img": "Sarson_da_saag.jpg",
+        "title": "Sarson da saag"
+      },
+      {
+        "img": "Dal_Makkhani.jpg",
+        "title": "Dal Makkhani"
+      },
+      {
+        "img": "Gol_Gappa.jpg",
+        "title": "Gol Gappa (pani pori)"
+      },
+      {
+        "img": "Chaat.jpg",
+        "title": "Chaat"
+      },
+      {
+        "img": "Butter_Naan.jpg",
+        "title": "Butter Naan"
+      },
+      {
+        "img": "Jalebi.webp",
+        "title": "Jalebi"
+      }
+    ]
+  },
+  {
+    "label": "Bundeli",
+    "slug": "Bundeli",
+    "title":"Bhulendi.png",
+    "state": "Uttar-Pradesh",
+    "description": "Bundeli cuisine belongs to the Bundelkhand region of central India, which covers parts of Madhya Pradesh and Uttar Pradesh (like Jhansi, Chhatarpur, Panna, Tikamgarh, Banda). It reflects the dry, rugged landscape and the warrior-agrarian lifestyle of Bundelkhand, with food that is rustic, earthy, and sustaining.",
+    "foods": [
+      {
+      "img": "Besan_Ke_Aaloo.jpg",
+      "title": "Besan Ke Aaloo"
+      },
+      {
+        "img": "Maheri.jpg",
+        "title": "Maheri"
+      },
+      {
+        "img": "Bara.jpg",
+        "title": "Bara"
+      },
+      {
+        "img": "Dal_Bafla.jpg",
+        "title": "Dal Bafla"
+      },
+      {
+        "img": "Ras_Kheer.jpg",
+        "title": "Ras Kheer"
+      },
+      {
+        "img": "chakki_Ki_shaak.jpg",
+        "title": "chakki Ki shaak"
+      },
+      {
+        "img": "Bhaaf_ki_Bati.jpg",
+        "title": "Bhaaf ki Bati"
+      },
+      {
+        "img": "Bafafi.png",
+        "title": "Bafafi"
+      }
+    ]
+  },
+  {
+    "label": "Bagheli",
+    "slug": "Bagheli",
+    "title":"Bagheli.png",
+    "state": "Uttar-Pradesh",
+    "description": "Bagheli cuisine comes from the Bagelkhand region of central India, mainly covering eastern Madhya Pradesh and parts of Uttar Pradesh (Rewa, Satna, Sidhi, Mirzapur, Singrauli, Shahdol, etc.). It reflects the agrarian and tribal lifestyle of the region, with food that is simple, earthy, and millet-based, deeply tied to local traditions.",
+    "foods": [
+      {
+      "img": "Indrahar.webp",
+      "title": "Indrahar"
+      },
+      {
+        "img": "Rasaj_kadhi.jpg",
+        "title": "Rasaj Kadhi"
+      },
+      {
+        "img": "Kusli.jpg",
+        "title": "Kusli"
+      },
+      {
+        "img": "chicken_Bagheli.jpg",
+        "title": "Chicken Bagheli"
+      },
+      {
+        "img": "Jalebi.webp",
+        "title": "Jalebi"
+      }
+    ]
+  },
+  {
+    "label": "Bhojpuri",
+    "slug": "Bhojpuri",
+    "title":"Bhojpuri.png",
+    "state": "Uttar-Pradesh",
+    "description": "Bhojpuri cuisine comes from the Bhojpuri-speaking region of eastern Uttar Pradesh, western Bihar, and parts of Jharkhand. It is one of the most diverse, hearty, and festive cuisines of North India, deeply tied to the agrarian lifestyle and rich cultural traditions of the Bhojpuri people.",
+    "foods": [
+      {
+      "img": "Litti_Chokha.webp",
+      "title": "Litti Chokha"
+      },
+      {
+        "img": "Sattu_Paratha.jpg",
+        "title": "Sattu Paratha"
+      },
+      {
+        "img": "Kadhi_Bari.webp",
+        "title": "Kadhi Bari"
+      },
+      {
+        "img": "Chokha.jpg",
+        "title": "Chokha"
+      },
+      {
+        "img": "Ghugni.jpg",
+        "title": "Ghugni"
+      },
+      {
+        "img": "Dal_Pitha.jpg",
+        "title": "Dal Pitha"
+      },
+      {
+        "img": "Thekua.jpg",
+        "title": "Thekua"
+      },
+      {
+        "img": "Tilkut.jpg",
+        "title": "Tilkut"
+      },
+      {
+        "img": "Malpua.jpg",
+        "title": "Malpua"
+      }
+    ]
+  },
+  {
+    "label": "Mughlai",
+    "slug": "Mughlai",
+    "title":"Mughlai.png",
+    "state": "Uttar-Pradesh",
+    "description": "Mughlai cuisine is one of the most celebrated royal cuisines of India, developed in the kitchens of the Mughal emperors (16th–19th century). It blends Persian, Turkish, and Central Asian influences with Indian spices and cooking techniques, resulting in rich, aromatic, and luxurious dishes.",
+    "foods": [
+      {
+      "img": "Murg_malali_Kebab.webp",
+      "title": "Murg malali Kebab"
+      },
+      {
+        "img": "Mutton_Galouti.jpg",
+        "title": "Mutton Galouti"
+      },
+      {
+        "img": "Reshimi_kebab.jpg",
+        "title": "Reshimi kebab"
+      },
+      {
+        "img": "Matton_Rogan_Josh.jpg",
+        "title": "Matton Rogan Josh"
+      },
+      {
+        "img": "Murgh_musallam.jpg",
+        "title": "Murgh musallam"
+      },
+      {
+        "img": "Nargisi_Kofta.jpg",
+        "title": "Nargisi Kofta"
+      },
+      {
+        "img": "Shahi_Paneer.jpg",
+        "title": "Shahi Paneer"
+      },
+      {
+        "img": "Malai_Kofta.jpg",
+        "title": "Malai Kofta"
+      },
+      {
+        "img": "Shahi_Tukda.jpg",
+        "title": "Shahi Tukda"
+      },
+      {
+        "img": "Sheer_Khurma.jpg",
+        "title": "Sheer Khurma"
+      }
+    ]
+  },
+  {
+    "label": "Garhwali",
+    "slug": "Garhwali",
+    "title":"Baadi.jpg",
+    "state": "Uttaranchal",
+    "description": "Garhwali cuisine is the traditional food of the Garhwal region in Uttarakhand, celebrated for its nutritious ingredients, rustic flavors, and simple cooking methods. It makes use of locally grown lentils (gahat, urad), leafy greens, millets (mandua, jhangora), potatoes, and minimal spices, creating hearty meals suited to the mountain lifestyle.",
+    "foods": [
+      {
+      "img": "Kafauli_Kapaa.jpg",
+      "title": "Kafauli Kapaa"
+      },
+      {
+        "img": "Phaanu.jpg",
+        "title": "Phaanu"
+      },
+      {
+        "img": "Baadi.jpg",
+        "title": "Baadi"
+      },
+      {
+        "img": "chainsoo.jpg",
+        "title": "chainsoo"
+      },
+      {
+        "img": "Aloo_ke_Gutke.jpg",
+        "title": "Aloo ke Gutke"
+      }
+    ]
+  },
+  {
+    "label": "Kumaoni",
+    "slug": "Kumaoni",
+    "title":"Arsa.jpg",
+    "state": "Uttaranchal",
+    "description": "Kumaoni cuisine is the traditional food of the Kumaon region in Uttarakhand, known for being simple, wholesome, and rich in natural flavors. It relies heavily on local pulses (like bhatt, gahat, arhar), millets (madua, jhangora), potatoes, and regional spices. The cooking style uses minimal oil and masalas but delivers a unique earthy taste.",
+    "foods": [
+      {
+      "img": "Bhang_ki_chuthey.jpg",
+      "title": "Bhang ki chuthey"
+      },
+      {
+        "img": "Kumaoni_Raita.jpg",
+        "title": "Kumaoni Raita"
+      },
+      {
+        "img": "Kandalee_ka_Saag.jpg",
+        "title": "Kandadee ke saag"
+      },
+      {
+        "img": "Arsa.jpg",
+        "title": "Arsa"
+      },
+      {
+        "img": "gulthiya.png",
+        "title": "Gulthiya"
+      }
+    ]
+  },
+  {
+    "label": "Najil Naadu",
+    "slug": "Najil-Naadu",
+    "state": "Tamil-Nadu",
+    "title":"Ulunahanchoru.jpg",
+    "description": "Nanjil-Nadu, the southern tip of Tamil Nadu near Kanyakumari, has a cuisine that beautifully blends Tamil flavors with Kerala influences. The food here reflects its coastal geography and fertile land — bringing together seafood, coconut, spices, and rice into soulful meals.",
+    "foods": [
+      {
+      "img": "Avial.jpg",
+      "title": "Avial"
+      },
+      {
+        "img": "Erriserry.webp",
+        "title": "Erriserry"
+      },
+      {
+        "img": "Ulunahanchoru.jpg",
+        "title": "Ulunahanchoru"
+      },
+      {
+        "img": "Kappa.jpg",
+        "title": "Kappa"
+      },
+      {
+        "img": "Meen_curry.jpg",
+        "title": "Meen curry"
+      },
+      {
+        "img": "Puttu.webp",
+        "title": "Puttu"
+      }
+    ]
+  },
+  {
+    "label": "Kongu Naadu",
+    "slug": "Kongu-Naadu",
+    "title":"Ragi_Pakoda.jpg",
+    "state": "Tamil-Nadu",
+    "description": "Kongu Naadu is the western region of Tamil Nadu, covering districts like Coimbatore, Erode, Salem, and Tirupur. Its cuisine is deeply tied to the agrarian lifestyle of the region, making use of millets, pulses, fresh vegetables, and locally available spices.",
+    "foods": [
+      {
+      "img": "Arisi_paruppu_Soru.jpg",
+      "title": "Arisi paruppu Soru"
+      },
+      {
+        "img": "Ragi_Puttumaavu.webp",
+        "title": "Ragi Puttumaavu"
+      },
+      {
+        "img": "Ragi_Pakoda.jpg",
+        "title": "Ragi Pakoda"
+      },
+      {
+        "img": "Thengai_Barbe.jpg",
+        "title": "Thengai Barbe"
+      },
+      {
+        "img": "Kadalai_Urundai.jpg",
+        "title": "Kadalai Urundai"
+      },
+      {
+        "img": "Thengai_paal.jpg",
+        "title": "Thengai paal"
+      }
+    ]
+  },
+  {
+    "label": "Madurai",
+    "slug": "Madurai",
+    "title":"Paruthi_Paal.jpg",
+    "state": "Tamil-Nadu",
+    "description": "Madurai, called the “Food Capital of Tamil Nadu”, is famous for its vibrant street food culture, bold flavors, and iconic non-vegetarian dishes. Unlike the milder temple-influenced cuisines of Thanjavur, Madurai’s food is spicy, rustic, and full of character, reflecting the city’s bustling heritage.",
+    "foods": [
+      {
+      "img": "Muttai_Parotta.jpg",
+      "title": "Muttai Parotta"
+      },
+      {
+        "img": "Kari_Dosai.jpg",
+        "title": "Kari Dosai"
+      },
+      {
+        "img": "Paruthi_Paal.jpg",
+        "title": "Paruthi Paal"
+      },
+      {
+        "img": "Jigar_thanda.webp",
+        "title": "Jigar thanda"
+      }
+    ]
+  },
+  {
+    "label": "Thanjavur",
+    "slug": "Thanjavur",
+    "state": "Tamil-Nadu",
+    "title":"Bhajji.jpg",
+    "description": "Thanjavur, often called the “Rice Bowl of Tamil Nadu”, has a cuisine that is wholesome, temple-influenced, and rich in tradition. Being a fertile delta region of the Cauvery, the food culture here is centered on rice, lentils, vegetables, and mild spices, often prepared in a way that balances taste and nutrition.",
+    "foods": [
+      {
+      "img": "Manappaarai_Murukku.jpg",
+      "title": "Manappaarai Murukku"
+      },
+      {
+        "img": "Kola_Urundai.jpg",
+        "title": "Kola Urundai"
+      },
+      {
+        "img": "KadalaiUrundai.jpg",
+        "title": "Kadalai Urundai"
+      },
+      {
+        "img": "Bhajji.jpg",
+        "title": "Bhajji"
+      },
+      {
+        "img": "Thavala_Adaw.jpg",
+        "title": "Thavala Adaw"
+      },
+      {
+        "img": "Ashoka_Halwa.jpg",
+        "title": "Ashoka Halwa"
+      },
+      {
+        "img": "Suruli_Poli.jpg",
+        "title": "Suruli Poli"
+      },
+      {
+        "img": "Soojji_Appam.jpg",
+        "title": "Soojji Appam"
+      }
+    ]
+  },
+  {
+    "label": "Bengali",
+    "slug": "Bengali",
+    "state": "West-Bengal",
+    "title":"Lyangcha.jpg",
+    "description": "Bengali cuisine is the culinary tradition of the Bengal region, primarily West Bengal in India and Bangladesh. It is known for its delicate flavors, use of mustard, and emphasis on fish, rice, and lentils. Bengali dishes balance sweet, sour, and spicy flavors and often include freshwater fish, shrimp, vegetables, and sweets.",
+    "foods": [
+      {
+      "img": "Gobindobhog_chaler_Poyesh.jpg",
+      "title": "Gobindobhog Chaler Poyesh"
+      },
+      {
+        "img": "Rasgulla.webp",
+        "title": "Rasgulla"
+      },
+      {
+        "img": "sarbhaja-and-sarpuriya-feature.webp",
+        "title": "Sarbhaja Sarpuriya"
+      },
+      {
+        "img": "Lyangcha.jpg",
+        "title": "Lyangcha"
+      },
+      {
+        "img": "Gohona_Bori.jpg",
+        "title": "Gohona Bori"
+      },
+      {
+        "img": "Aloo_Posto.jpg",
+        "title": "Aloo Posto"
+      },
+      {
+        "img": "Shorshe_Pabda.jpg",
+        "title": "Shorshe Pabda"
+      },
+      {
+        "img": "Kosha_Mangshe.jpg",
+        "title": "Kosha Mangshe"
+      },
+      {
+        "img": "Jolbhora.jpg",
+        "title": "Jolbhora"
+      }
+    ]
+  },
+  {
+    "label": "Nepali",
+    "slug": "Nepali",
+    "state": "Sikkim",
+    "title":"chatamari.jpg",
+    "description": "Nepali cuisine is the traditional food of Nepal, reflecting its diverse ethnic groups, geography, and climate. It is known for being simple, hearty, and balanced, often featuring rice, lentils, vegetables, and meat.",
+    "foods": [
+      {
+      "img": "Momos.jpg",
+      "title": "Momos (dumplings)"
+      },
+      {
+        "img": "Thukpa.jpg",
+        "title": "Thukpa (Noodle soup)"
+      },
+      {
+        "img": "Gundruk.jpg",
+        "title": "Gundruk (fermented greens)"
+      },
+      {
+        "img": "chatamari.jpg",
+        "title": "chatamari (Nepall pizza)"
+      },
+      {
+        "img": "Bara.webp",
+        "title": "Bara"
+      }
+    ]
+  },
+  {
+    "label": "Tibetan",
+    "slug": "Tibetan",
+    "state": "Sikkim",
+    "title":"Labsha.jpg",
+    "description": "Tibetan cuisine is the traditional food of Tibet, shaped by its high-altitude, cold climate, and Himalayan geography. It focuses on hearty, warming dishes that provide energy and sustenance.",
+    "foods": [
+      {
+      "img": "Tsampa.webp",
+      "title": "Tsampa"
+      },
+      {
+        "img": "Butter_Tea.jpg",
+        "title": "Butter Tea"
+      },
+      {
+        "img": "Shaphaley.jpg",
+        "title": "Shaphaley"
+      },
+      {
+        "img": "Labsha.jpg",
+        "title": "Labsha"
+      },
+      {
+        "img": "chang.jpg",
+        "title": "chang"
+      },
+      {
+        "img": "Po_Cha.jpg",
+        "title": "Po Cha"
+      }
+    ]
+  },
+  {
+    "label": "Native Lepcha",
+    "slug": "Native-Lepcha",
+    "state": "Sikkim",
+    "title":"Suzom.jpg",
+    "description": "Lepcha cuisine is the traditional food of the Lepcha people, an indigenous community primarily from Sikkim and parts of Darjeeling, India, and eastern Nepal. It is simple, natural, and healthy, reflecting a close connection with local forests, rivers, and mountains.",
+    "foods": [
+      {
+      "img": "Khozi.jpg",
+      "title": "Khozi"
+      },
+      {
+        "img": "Thukpa.jpg",
+        "title": "Thukpa"
+      },
+      {
+        "img": "Suzom.jpg",
+        "title": "Suzom"
+      },
+      {
+        "img": "Sorong_Bectuluk.jpg",
+        "title": "Sorong Bectuluk"
+      }
+    ]
+  },
+  {
+    "label": "Gujarati",
+    "slug": "Gujarati",
+    "state": "Gujarat",
+    "title":"Khandvi.jpg",
+    "description": "Gujarati cuisine is the traditional food of Gujarat, western India, known for its vegetarian variety, sweet-salty flavors, and light, nutritious meals. It combines seasonal vegetables, lentils, grains, and snacks with a balance of spices, jaggery (sweetness), and tanginess.",
+    "foods": [
+      {
+      "img": "Dhokla.jpg",
+      "title": "Dhokla"
+      },
+      {
+        "img": "Khandvi.jpg",
+        "title": "Khandvi"
+      },
+      {
+        "img": "Undhiyu.jpg",
+        "title": "Undhiyu"
+      },
+      {
+        "img": "Sev_Tameta_Nu_Shaak.jpg",
+        "title": "Sev Tameta Nu Shaak"
+      },
+      {
+        "img": "Fafda.jpg",
+        "title": "Fafda"
+      },
+      {
+        "img": "Handvo.jpg",
+        "title": "Handvo"
+      },
+      {
+        "img": "Dal_dhokli.jpg",
+        "title": "Dal Dhokli"
+      }
+    ]
+  },
+  {
+    "label": "Goan",
+    "slug": "Goan",
+    "state": "Goa",
+    "title":"Goan_Fish_curry.jpg",
+    "description": "Goan cuisine is the traditional food of Goa, India, shaped by its Konkan roots and Portuguese influence. It is famous for its seafood, coconut, rice, and bold spices, with a mix of Hindu, Catholic, and Portuguese cooking styles.",
+    "foods": [
+      {
+      "img": "Vindaloo.jpg",
+      "title": "Vindaloo"
+      },
+      {
+        "img": "Cafreal.webp",
+        "title": "Cafreal"
+      },
+      {
+        "img": "Goan_Fish_curry.jpg",
+        "title": "Goan Fish curry"
+      },
+      {
+        "img": "Pork_Chorizoо.jpg",
+        "title": "Pork Chorizoо"
+      },
+      {
+        "img": "Bebinca.jpg",
+        "title": "Bebinca"
+      },
+      {
+        "img": "Xacuti.jpg",
+        "title": "Xacuti"
+      },
+      {
+        "img": "Dal_dhokli.jpg",
+        "title": "Dal Dhokli"
+      }
+    ]
+  },
+  {
+    "label": "Assamese",
+    "slug": "Assamese",
+    "state": "Assam",
+    "title":"Til_Gahori.jpg",
+    "description": "Assamese cuisine is the traditional food of Assam, Northeast India, known for its subtle flavors, use of local herbs, and minimal oil or spices. It highlights rice, fish, meat, and green vegetables, often cooked in ways that preserve their natural taste.",
+    "foods": [
+      {
+      "img": "Masor_Tenga.jpg",
+      "title": "Masor Tenga"
+      },
+      {
+        "img": "Patot_Diya_Maas.jpg",
+        "title": "Patot Diya Maas"
+      },
+      {
+        "img": "Til_Gahori.jpg",
+        "title": "Til Gahori"
+      },
+      {
+        "img": "Doi_Chira.jpg",
+        "title": "Doi Chira (Jolpaan)"
+      },
+      {
+        "img": "Kumla_Jalpan.webp",
+        "title": "Kumla Jalpan"
+      },
+      {
+        "img": "Aloo_Pitika.jpg",
+        "title": "Aloo Pitika"
+      },
+      {
+        "img": "Omitar_khar.jpg",
+        "title": "Omitar khar"
+      }
+    ]
+  },
+  {
+    "label": "Arunachali",
+    "slug": "Arunachali",
+    "state": "Arunachal",
+    "title":"Lukter.jpg",
+    "description": "Arunachali cuisine is rooted in the tribal traditions of Arunachal Pradesh, featuring simple, healthy, and organic preparations. It emphasizes the use of fresh herbs, bamboo shoots, fermented products, and local meats. Rice is the staple, often accompanied by boiled or smoked vegetables, chutneys, and dishes like thukpa and momo. The food is mildly spiced, relying more on natural flavors than heavy seasonings, reflecting the state’s harmony with nature.",
+    "foods": [
+      {
+      "img": "Apong.jpg",
+      "title": "Apong"
+      },
+      {
+        "img": "Pika_Pila.jpg",
+        "title": "Pika Pila"
+      },
+      {
+        "img": "Lukter.jpg",
+        "title": "Lukter"
+      },
+      {
+        "img": "Pehak.jpg",
+        "title": "Pehak"
+      },
+      {
+        "img": "Chura_Sabji.jpg",
+        "title": "Chura Sabji"
+      },
+      {
+        "img": "Marua.jpg",
+        "title": "Marua"
+      }
+    ]
+  },
+  {
+    "label": "Chhattisgarhi",
+    "slug": "Chhattisgarhi",
+    "state": "Chhattisgarh",
+    "title":"Aamat.jpg",
+    "description": "Chhattisgarhi cuisine is rustic and traditional, centered around rice, lentils, and leafy greens, with unique dishes like chila, fara, bafauri, and angakar roti. It makes use of locally available grains, forest produce, and minimal spices, offering wholesome, earthy flavors that reflect the state’s agrarian and tribal roots.",
+    "foods": [
+      {
+      "img": "Muthia.jpg",
+      "title": "Muthia"
+      },
+      {
+        "img": "Aamat.jpg",
+        "title": "Aamat"
+      },
+      {
+        "img": "Chila.jpg",
+        "title": "Chila"
+      },
+      {
+        "img": "Bhajiya.jpg",
+        "title": "Bhajiya"
+      },
+      {
+        "img": "Bara.jpg",
+        "title": "Bara"
+      },
+      {
+        "img": "Tilgur.jpg",
+        "title": "Tilgur"
+      },
+      {
+        "img": "Faraa.jpg",
+        "title": "Faraa.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Bihari",
+    "slug": "Bihari",
+    "state": "Bihar",
+    "title":"Chana_ghugni.jpg",
+    "description": "Bihari cuisine is hearty and diverse, known for dishes like litti chokha, sattu paratha, thekua, and flavorful meat curries. It combines rustic cooking with bold spices, smoked flavors, and seasonal vegetables, reflecting both agrarian traditions and festive richness.",
+    "foods": [
+      {
+      "img": "Thekua.jpg",
+      "title": "Thekua"
+      },
+      {
+        "img": "Kadhi_Badi.jpg",
+        "title": "Kadhi Badi"
+      },
+      {
+        "img": "Chana_ghugni.jpg",
+        "title": "Chana Ghugni"
+      },
+      {
+        "img": "Dal_Pitha.jpg",
+        "title": "Dal Pitha"
+      },
+      {
+        "img": "Laung_Latika.jpg",
+        "title": "Laung Latika"
+      },
+      {
+        "img": "Sattu_drink.jpg",
+        "title": "Sattu drink"
+      }
+    ]
+  },
+  {
+    "label": "Tripuri",
+    "slug": "Tripuri",
+    "state": "Tripura",
+    "title":"Tripuri.avif",
+    "description": "Tripuri cuisine is rich, earthy, and deeply rooted in the tribal traditions of Tripura. It features rice as the staple, paired with fish, meat, and locally grown vegetables. Dishes often use fresh herbs, bamboo shoots, and fermented ingredients like berma (fermented fish), giving the food a bold, tangy, and smoky flavor unique to the region.",
+    "foods": [
+      {
+      "img": "Bhangui.jpg",
+      "title": "Bhangui"
+      },
+      {
+        "img": "Gudok.jpg",
+        "title": "Gudok"
+      },
+      {
+        "img": "Wahan_Mosdeng.jpg",
+        "title": "Wahan Mosdeng"
+      },
+      {
+        "img": "Kosoi_Bwtwi.jpg",
+        "title": "Kosoi Bwtwi"
+      },
+      {
+        "img": "Mosdeng_Serma.jpg",
+        "title": "Mosdeng Serma"
+      },
+      {
+        "img": "Wak_Bahan.png",
+        "title": "Wak Bahan"
+      }
+    ]
+  },
+  {
+    "label": "Telugu",
+    "slug": "Telugu",
+    "state": "Telangana",
+    "title":"Telugu.jpg",
+    "description": "Telugu cuisine is known for its bold, spicy, and tangy flavors, with a wide variety of vegetarian and non-vegetarian dishes. It features rice as the staple, paired with fiery pickles, lentil-based curries, tangy chutneys, and hearty meat preparations, reflecting the rich food traditions of Andhra Pradesh and Telangana.",
+    "foods": [
+      {
+      "img": "Sarra_Pindi.png",
+      "title": "Sarra Pindi"
+      },
+      {
+        "img": "Malidalu.jpg",
+        "title": "Malidalu"
+      },
+      {
+        "img": "Sakinalu.jpg",
+        "title": "Sakinalu"
+      },
+      {
+        "img": "Golichina_Mamsam.jpg",
+        "title": "Golichina Mamsam"
+      },
+      {
+        "img": "Thunti_Koora.jpg",
+        "title": "Thunti Koora"
+      },
+      {
+        "img": "Potlakaya_Pulusu.webp",
+        "title": "Potlakaya Pulusu"
+      }
+    ]
+  },
+  {
+    "label": "Hyderabadi",
+    "slug": "Hyderabadi",
+    "state": "Telangana",
+    "title":"Hyderabadi.jpg",
+    "description": "Hyderabadi cuisine is a rich blend of Mughlai, Turkish, and Arabic flavors combined with local Telugu and Marathwada influences. Known for its aromatic spices, slow-cooked dishes, and royal heritage, it is famous for iconic delicacies like Hyderabadi Biryani, Haleem, kebabs, and rich desserts. The cuisine emphasizes bold flavors, fragrant rice, and a balance of heat, tang, and sweetness.",
+    "foods": [
+      {
+      "img": "Qubani_ka_Meetha.jpg",
+      "title": "Qubani ka Meetha"
+      },
+      {
+        "img": "Hyderabadi_Biryani.jpg",
+        "title": "Hyderabadi Biryani"
+      }
+    ]
+  },
+  {
+    "label": "Rajasthani",
+    "slug": "Rajasthani",
+    "state": "Rajasthan",
+    "title":"Rajasthani.jpg",
+    "description": "Rajasthani cuisine is famous for its rich, hearty, and spice-laden dishes that evolved in a desert climate. It features specialties like dal baati churma, gatte ki sabzi, ker sangri, and sweets made with generous use of ghee, showcasing the royal and rustic flavors of Rajasthan.",
+    "foods": [
+      {
+      "img": "Dal_baati_churmа.jpg",
+      "title": "Dal baati churmа"
+      },
+      {
+        "img": "Panchratna_dal.jpg",
+        "title": "Panchratna dal"
+      },
+      {
+        "img": "Papad_ro_saag.jpg",
+        "title": "Papad ro saag"
+      },
+      {
+        "img": "Gatte_ro_saag.jpg",
+        "title": "Gatte ro saag"
+      },
+      {
+        "img": "Ghevar.jpg",
+        "title": "Ghevar"
+      },
+      {
+        "img": "Laal_Maas.jpg",
+        "title": "Laal Maas"
+      },
+      {
+        "img": "Ker_Sangri.jpg",
+        "title": "Ker Sangri"
+      }
+    ]
+  },
+  {
+    "label": "Punjabi",
+    "slug": "Punjabi",
+    "state": "Punjab",
+    "title":"Punjabi.avif",
+    "description": "Punjabi cuisine is hearty and robust, known for its rich flavors, buttery curries, tandoori breads, and diverse vegetarian and non-vegetarian dishes, with staples like butter chicken, sarson da saag, and makki di roti reflecting the region’s agricultural heritage.",
+    "foods": [
+      {
+      "img": "Dal_Makhani.jpg",
+      "title": "Dal Makhani"
+      },
+      {
+        "img": "Sarson_ka_Saag.jpg",
+        "title": "Sarson ka Saag"
+      },
+      {
+        "img": "chole_Bhature.jpg",
+        "title": "Chole Bhature"
+      },
+      {
+        "img": "Paneer_Tikka.jpg",
+        "title": "Paneer Tikka"
+      },
+      {
+        "img": "Laasi.jpg",
+        "title": "Laasi"
+      },
+      {
+        "img": "Tandoori_chiken.jpg",
+        "title": "Tandoori chiken"
+      },
+      {
+        "img": "Amritsari_Kulcha.jpg",
+        "title": "Amritsari Kulcha"
+      },
+      {
+        "img": "Amritsari_Fish.jpg",
+        "title": "Amritsari Fish"
+      }
+    ]
+  },
+  {
+    "label": "Odia",
+    "slug": "Odia",
+    "state": "Orissa",
+    "title":"Odia.jpg",
+    "description": "Odia cuisine is simple yet flavorful, centered around rice, lentils, and seafood, with a balance of sweet and savory dishes. It is known for delicacies like dalma, pakhala bhata, machha tarkari, and the famous temple offering, chhena-based sweets such as rasagola and chhena poda.",
+    "foods": [
+      {
+      "img": "Dalura.jpg",
+      "title": "Dalura"
+      },
+      {
+        "img": "Pakhala_Bhata.webp",
+        "title": "Pakhala Bhata"
+      },
+      {
+        "img": "Ghuguni.jpg",
+        "title": "Ghuguni"
+      },
+      {
+        "img": "Patra-Poda_Maachha.jpg",
+        "title": "Patra-Poda Maachha"
+      },
+      {
+        "img": "Pithas.jpg",
+        "title": "Pithas"
+      },
+      {
+        "img": "Chakuli_Pitha.jpg",
+        "title": "Chakuli Pitha"
+      },
+      {
+        "img": "Sajana_Saga_Badi_Bhaja.jpg",
+        "title": "Sajana Saga Badi Bhaja"
+      },
+      {
+        "img": "Chaula_Bara.jpg",
+        "title": "Chaula Bara"
+      }
+    ]
+  },
+  {
+    "label": "Naga",
+    "slug": "Naga",
+    "state": "Nagaland",
+    "title":"Naga.avif",
+    "description": "Naga cuisine is bold and rustic, known for its use of fermented foods, smoked meats, bamboo shoots, and a variety of fiery chillies, reflecting the diverse tribal traditions of Nagaland.",
+    "foods": [
+      {
+      "img": "Aikibeye.jpg",
+      "title": "Aikibeye"
+      },
+      {
+        "img": "Anishi.jpg",
+        "title": "Anishi"
+      },
+      {
+        "img": "Galho.jpg",
+        "title": "Galho"
+      },
+      {
+        "img": "Samathu.jpg",
+        "title": "Samathu"
+      },
+      {
+        "img": "Akini_chokibo.jpg",
+        "title": "Akini chokibo"
+      },
+      {
+        "img": "Zutho.jpg",
+        "title": "Zutho"
+      }
+    ]
+  },
+  {
+    "label": "Mizo",
+    "slug": "Mizo",
+    "state": "Mizoram",
+    "title":"Mizo.webp",
+    "description": "Mizo cuisine is mild, simple, and wholesome, often featuring steamed or boiled dishes made with rice, fresh vegetables, herbs, and meats, highlighting the subtle yet earthy flavors of Mizoram.",
+    "foods": [
+      {
+      "img": "Ваi.jpg",
+      "title": "Ваi"
+      },
+      {
+        "img": "Chhum_Han.jpg",
+        "title": "Chhum Han"
+      },
+      {
+        "img": "Panch_Phoron_Tarka.jpg",
+        "title": "Panch Phoron Tarka"
+      },
+      {
+        "img": "Koat_Pitha.jpg",
+        "title": "Koat Pitha"
+      },
+      {
+        "img": "Sawhchiar.jpg",
+        "title": "Sawhchiar"
+      },
+      {
+        "img": "Misa_Mach_Poora.jpg",
+        "title": "Misa Mach Poora"
+      },
+      {
+        "img": "Arsa_Buhchiar.jpg",
+        "title": "Arsa Buhchiar"
+      },
+      {
+        "img": "Vawksa_Rep.jpg",
+        "title": "Vawksa Rep"
+      }
+    ]
+  },
+  {
+    "label": "Meghalaya",
+    "slug": "Meghalaya",
+    "state": "Meghalaya",
+    "title":"Meghalaya.png",
+    "description": "Meghalayan cuisine is diverse and rooted in tribal traditions, featuring rice as the staple along with smoked meats, fermented foods, bamboo shoots, and flavorful dishes from the Khasi, Garo, and Jaintia communities.",
+    "foods": [
+      {
+      "img": "Jadoh.jpg",
+      "title": "Jadoh"
+      },
+      {
+        "img": "Kyat.jpg",
+        "title": "Kyat"
+      },
+      {
+        "img": "Minil_songa.jpg",
+        "title": "Minil Songa"
+      },
+      {
+        "img": "Wak_Tangek_Pura.jpg",
+        "title": "Wak Tangek Pura"
+      },
+      {
+        "img": "tungry_mboi.jpg",
+        "title": "Tungry Mboi"
+      },
+      {
+        "img": "Doh_Sniang_Nei-Long.jpg",
+        "title": "Doh Sniang Nei-Long"
+      },
+      {
+        "img": "Nakham_Bitchi.webp",
+        "title": "Nakham Bitchi"
+      },
+      {
+        "img": "Pumaloi.png",
+        "title": "Pumaloi"
+      },
+      {
+        "img": "Pus_Paru_Pudum_food.jpg",
+        "title": "Pus Paru and Pudum food"
+      }
+    ]
+  },
+  {
+    "label": "Manipuri",
+    "slug": "Manipuri",
+    "state": "Manipur",
+    "title":"Manipuri.jpg",
+    "description": "Manipuri cuisine is fresh, earthy, and aromatic, built around rice, seasonal vegetables, fermented fish, and herbs, with dishes like eromba and kangshoi reflecting the state’s simple yet flavorful food culture.",
+    "foods": [
+      {
+      "img": "Eromba.jpg",
+      "title": "Eromba"
+      },
+      {
+        "img": "Chamthong.png",
+        "title": "Chamthong"
+      },
+      {
+        "img": "Singju.jpg",
+        "title": "Singju"
+      },
+      {
+        "img": "chak-hao_kheer.jpg",
+        "title": "Chak-hao Kheer"
+      },
+      {
+        "img": "Sana_Thongba.jpg",
+        "title": "Sana Thongba"
+      },
+      {
+        "img": "Morok_Metpa.jpg",
+        "title": "Morok Metpa"
+      },
+      {
+        "img": "Ngari.jpg",
+        "title": "Ngari"
+      },
+      {
+        "img": "Paaknam.png",
+        "title": "Paaknam"
+      }
+    ]
+  },
+  {
+    "label": "Marathi",
+    "slug": "Marathi",
+    "state": "Maharashtra",
+    "title":"Marathi.jpg",
+    "description": "Marathi cuisine reflects the cultural richness of Maharashtra, offering a wide variety of vegetarian and non-vegetarian dishes. It balances mild, tangy, and spicy flavors, with staples like bhakri, varan bhaat, amti, poha, usal, and puran poli. Coastal regions contribute seafood specialties, while festive dishes and street foods like pav bhaji and vada pav showcase its diversity, making it both homely and vibrant.",
+    "foods": [
+      {
+      "img": "Vada_Pav.jpg",
+      "title": "Vada Pav"
+      },
+      {
+        "img": "Pav_Bhoji.jpg",
+        "title": "Pav Bhoji"
+      },
+      {
+        "img": "Kanda_Bhaji.jpg",
+        "title": "Kanda Bhaji"
+      },
+      {
+        "img": "Puran_Poli.jpg",
+        "title": "Puran Poli"
+      },
+      {
+        "img": "Bhakri.jpg",
+        "title": "Bhakri"
+      }
+    ]
+  },
+  {
+    "label": "Kannada",
+    "slug": "Kannada",
+    "state": "Karnataka",
+    "title":"Kannada.jpg",
+    "description": "Kannada cuisine, from Karnataka, is rich, diverse, and regionally distinct, blending coastal, Malnad, and North Karnataka traditions. It features staples like ragi mudde, bisi bele bath, jolada rotti, neer dosa, and varieties of sambhar and chutneys. While coastal areas highlight seafood and coconut-based dishes, the interiors focus on millet, pulses, and spicy curries. Sweets like Mysore pak and holige further showcase the state’s culinary heritage, making it wholesome and flavorful.",
+    "foods": [
+      {
+      "img": "Bisi_Bele_Bath.jpg",
+      "title": "Bisi Bele Bath"
+      },
+      {
+        "img": "Ragi_Mudde.jpg",
+        "title": "Ragi Mudde"
+      },
+      {
+        "img": "Neer_Dosa.jpg",
+        "title": "Neer Dosa"
+      },
+      {
+        "img": "Mysore_Pak.jpg",
+        "title": "Mysore Pak"
+      },
+      {
+        "img": "Gojju.jpg",
+        "title": "Gojju"
+      },
+      {
+        "img": "Chiroti.jpg",
+        "title": "Chiroti"
+      }
+    ]
+  },
+  {
+    "label": "Jharkhand",
+    "slug": "Jharkhand",
+    "state": "Jharkhand",
+    "title":"Jharkhand.webp",
+    "description": "Jharkhand cuisine is simple, rustic, and deeply connected to its tribal heritage, emphasizing seasonal ingredients and traditional cooking methods. Rice, millet, and lentils form the staple base, accompanied by dishes like dhuska, litti, pittha, and handia (a traditional rice beer). The cuisine also makes use of forest produce, leafy greens, bamboo shoots, and various meats, reflecting the region’s agrarian and tribal lifestyle. With its earthy flavors and minimal use of oil and spices, Jharkhandi food stands out as wholesome and authentic.",
+    "foods": [
+      {
+      "img": "Dhuska.jpg",
+      "title": "Dhuska"
+      },
+      {
+        "img": "Litti-Chokha.jpg",
+        "title": "Litti-Chokha"
+      },
+      {
+        "img": "Malpua.jpg",
+        "title": "Malpua"
+      },
+      {
+        "img": "Goda_Rice.jpg",
+        "title": "Goda Rice"
+      },
+      {
+        "img": "Arsa.jpg",
+        "title": "Arsa"
+      },
+      {
+        "img": "Koinar_sag.webp",
+        "title": "Koinar sag"
+      },
+      {
+        "img": "Gulgula.jpg",
+        "title": "Gulgula"
+      }
+    ]
+  },
+  {
+    "label": "Pahari",
+    "slug": "Pahari",
+    "state": "Himachal",
+    "title":"Pahari.jpg",
+    "description": "Pahari cuisine is rooted in the hilly regions of Himachal Pradesh and Uttarakhand, reflecting the use of locally grown grains, pulses, and fresh produce. It is wholesome, mildly spiced, and often cooked slowly to retain flavors. Popular dishes include madra, siddu, chha gosht, chainsoo, aloo ke gutke, and bhatt ki churkani, with rice and mandua (finger millet) as staples. The cuisine emphasizes simple, nourishing food suited to the cold climate, with a balance of earthy, tangy, and aromatic flavors.",
+    "foods": [
+      {
+      "img": "Aloo_Palda.jpg",
+      "title": "Aloo Palda"
+      },
+      {
+        "img": "Chana_Madra.jpg",
+        "title": "Chana Madra"
+      },
+      {
+        "img": "Siddu.jpg",
+        "title": "Siddu"
+      },
+      {
+        "img": "Mandua.webp",
+        "title": "Mandua"
+      },
+      {
+        "img": "Bal_Mithai.jpg",
+        "title": "Bal Mithai"
+      },
+      {
+        "img": "Kafuli.jpg",
+        "title": "Kafuli"
+      }
+    ]
+  },
+  {
+    "label": "Haryanvi",
+    "slug": "Haryanvi",
+    "state": "Haryana",
+    "title":"Haryanvi.jpg",
+    "description": "Haryanvi cuisine is rustic, hearty, and deeply connected to the agrarian lifestyle of the state. It emphasizes simple, wholesome meals made from locally grown grains, dairy, and seasonal vegetables. Staples include roti made of wheat, bajra, or jowar, paired with homemade butter, ghee, and buttermilk. Popular dishes include bajra khichdi, kachri ki chutney, mixed dals, churma, and various milk-based sweets, reflecting the region’s love for rich dairy and nourishing foods.",
+    "foods": [
+      {
+      "img": "Singri_Ki_Sabji.jpg",
+      "title": "Singri Ki Sabji"
+      },
+      {
+        "img": "Hara_Dhania_Cholia.webp",
+        "title": "Hara Dhania Cholia"
+      },
+      {
+        "img": "Kadhi_Pakora.jpg",
+        "title": "Kadhi Pakora"
+      },
+      {
+        "img": "Besan_Masala_Roti.jpg",
+        "title": "Besan Masala Roti"
+      },
+      {
+        "img": "Gajar_Methi.jpg",
+        "title": "Gajar Methi"
+      },
+      {
+        "img": "Alsi_ki_Pinni.jpg",
+        "title": "Alsi ki Pinni"
+      }
+    ]
+  },
+  {
+    "label": "Malabar",
+    "slug": "Malabar",
+    "state": "Haryana",
+    "title":"Malabar.jpg",
+    "description": "Malabar cuisine, from the coastal Malabar region of Kerala, is famous for its rich flavors, heavy use of coconut, fragrant spices, and influences from Arab, Mughal, and Portuguese traders. Rice, seafood, and meat form the staples, with specialties like Malabar biryani, pathiri, kallummakkaya (mussels), meen curry, and chicken sukka. The cuisine is also known for its snacks and sweets such as unnakkaya, pazham pori, and halwa, reflecting both the coastal abundance and centuries of cultural exchange.",
+    "foods": [
+      {
+      "img": "Malabar_Biryani.jpg",
+      "title": "Malabar Biryani"
+      },
+      {
+        "img": "Pathiri.jpg",
+        "title": "Pathiri"
+      },
+      {
+        "img": "Unnakaya.jpg",
+        "title": "Unnakaya"
+      },
+      {
+        "img": "Kozi_Pacha_Vattichathu.jpg",
+        "title": "Kozi Pacha Vattichathu"
+      },
+      {
+        "img": "Nei_Choru.jpg",
+        "title": "Nei Choru"
+      },
+      {
+        "img": "ArikRadukka.jpg",
+        "title": "ArikRadukka"
+      },
+      {
+        "img": "Pazham_Nira_Chathu.jpg",
+        "title": "Pazham Nira Chathu"
+      }
+    ]
+  }
+
+]

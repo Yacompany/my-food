@@ -1,0 +1,451 @@
+[
+  {
+      "slug": "fried-rice-premix",
+      "name": "Veg Fried Rice Premix",
+      "image": "Veg_Fried_Rice.png",
+      "price": 199,
+      "originalPrice": 249,
+      "discount": 20,
+      "inStock": true,
+      "rating": 4.5,
+      "description": "Savor the authentic flavors of restaurant-style Veg Fried Rice in the comfort of your home with our premium premix. This easy-to-prepare mix contains a perfect blend of aromatic spices, dehydrated vegetables, and premium rice that cooks to perfection every time.",
+      "features": [
+        "Ready in just 10 minutes - save time without compromising on taste",
+        "No artificial preservatives or added MSG",
+        "Perfectly balanced blend of spices for authentic flavor",
+        "Rich in fiber and essential nutrients from real vegetables",
+        "Consistent results every time you cook"
+      ],
+      "ingredients":"Premium Basmati Rice (65%) Dehydrated Vegetables Carrot,Beans,Cabbage,Capsicum Salt Sugar Spices & Condiments Edible Vegetable Oil Hydrolyzed Vegetable Protein Acidity Regulator (INS 330) Permitted Class II Preservatives (INS 211, INS 202)",
+      "buy": {
+        "website": "/",
+        "contact": "+91-9876543210",
+        "whatsapp": "https://wa.me/919876543210",
+        "email": "info@example.com",
+        "youtube": "https://youtube.com/samritfood",
+        "linkedin": "https://linkedin.com/company/samritfood"
+      },
+      "feedbackLink": "/feedback"
+    },
+    {
+    "slug": "Chicken-Momos",
+    "name": "Chicken Momos",
+    "image": "Chicken_Momos.png",
+    "price": 199,
+    "originalPrice": 249,
+    "discount": 20,
+    "inStock": true,
+    "rating": 4.5,
+    "description": "Savor the authentic flavors of restaurant-style Chicken Momos with our premium premix. Crafted for convenience, this mix combines tender chicken, aromatic spices, and a perfect dough blend to deliver delicious momos in minutes. Ideal for quick meals, snacks, or parties.",
+    "features": [
+      "Ready in just 15 minutes – fresh momos anytime at home",
+      "Authentic Himalayan-style chicken stuffing",
+      "No artificial preservatives or added MSG",
+      "Rich in protein and essential nutrients",
+      "Perfect for steaming or pan-frying"
+    ],
+    "ingredients": "Refined Wheat Flour (Maida), Chicken Mince (30%), Onion, Ginger, Garlic, Green Chili, Spices & Condiments, Salt, Edible Vegetable Oil, Permitted Preservatives (INS 211, INS 202).",
+    "buy": {
+      "website": "/",
+      "contact": "+91-9876543210",
+      "whatsapp": "https://wa.me/919876543210",
+      "email": "info@example.com",
+      "youtube": "https://youtube.com/samritfood",
+      "linkedin": "https://linkedin.com/company/samritfood"
+    },
+    "feedbackLink": "/feedback"
+  },
+  {
+    "slug": "Cholla-Masala",
+    "name": "Cholla Masala",
+    "image": "Cholla_Masala.png",
+    "price": 199,
+    "originalPrice": 249,
+    "discount": 20,
+    "inStock": true,
+    "rating": 4.6,
+    "description": "Experience the rich and spicy taste of authentic Punjabi Cholla Masala with our easy-to-cook premix. A perfect blend of chickpeas, onions, tomatoes, and handpicked spices that brings you the traditional dhaba-style flavor in minutes. Ideal for lunch, dinner, or festive occasions.",
+    "features": [
+      "Restaurant-style Punjabi Cholla Masala ready in 20 minutes",
+      "Made with premium quality chickpeas and natural spices",
+      "No artificial preservatives or MSG",
+      "Rich in protein and dietary fiber",
+      "Perfect to pair with bhature, puri, or rice"
+    ],
+    "ingredients": "White Chickpeas (Kabuli Chana 60%), Onion, Tomato, Ginger, Garlic, Green Chili, Coriander Powder, Cumin Seeds, Garam Masala, Turmeric, Red Chili Powder, Salt, Edible Vegetable Oil, Permitted Preservatives (INS 211, INS 202).",
+    "buy": {
+      "website": "/",
+      "contact": "+91-9876543210",
+      "whatsapp": "https://wa.me/919876543210",
+      "email": "info@example.com",
+      "youtube": "https://youtube.com/samritfood",
+      "linkedin": "https://linkedin.com/company/samritfood"
+    },
+    "feedbackLink": "/feedback"
+  },
+  {
+    "slug": "Dal-Makhani",
+    "name": "Dal Makhani",
+    "image": "Dal_Makhani.png",
+    "price": 229,
+    "originalPrice": 279,
+    "discount": 18,
+    "inStock": true,
+    "rating": 4.8,
+    "description": "Relish the creamy and flavorful Dal Makhani, a signature dish of North India, now made easy with our premium premix. Prepared with whole black lentils, red kidney beans, aromatic spices, and a touch of fresh cream, this dish delivers the authentic restaurant-style taste at home in minutes.",
+    "features": [
+      "Authentic Punjabi-style Dal Makhani ready in 25 minutes",
+      "Slow-cooked flavor with a rich, creamy texture",
+      "Made with high-quality black lentils and kidney beans",
+      "No artificial preservatives or added colors",
+      "Perfect accompaniment for naan, roti, or steamed rice"
+    ],
+    "ingredients": "Whole Black Lentils (Urad Dal 55%), Red Kidney Beans (Rajma 15%), Onion, Tomato, Ginger, Garlic, Butter, Fresh Cream, Garam Masala, Cumin Seeds, Turmeric, Red Chili Powder, Coriander Powder, Salt, Edible Vegetable Oil, Permitted Preservatives (INS 211, INS 202).",
+    "buy": {
+      "website": "/",
+      "contact": "+91-9876543210",
+      "whatsapp": "https://wa.me/919876543210",
+      "email": "info@example.com",
+      "youtube": "https://youtube.com/samritfood",
+      "linkedin": "https://linkedin.com/company/samritfood"
+    },
+    "feedbackLink": "/feedback"
+  },
+  {
+    "slug": "Hot-Sour-Chutney",
+    "name": "Hot Sour Chutney",
+    "image": "Hot_Sour_Chutney.png",
+    "price": 149,
+    "originalPrice": 199,
+    "discount": 25,
+    "inStock": true,
+    "rating": 4.4,
+    "description": "Add a fiery twist to your meals with our Hot Sour Chutney. Crafted with a perfect balance of chilies, garlic, vinegar, and spices, this chutney delivers bold flavors that complement momos, fried rice, noodles, or snacks effortlessly.",
+    "features": [
+      "Spicy, tangy and bold flavor profile",
+      "Perfect dip for momos, rolls, pakoras and snacks",
+      "Made with natural ingredients and no artificial colors",
+      "Ready-to-use – saves time in the kitchen",
+      "Versatile chutney that enhances multiple cuisines"
+    ],
+    "ingredients": "Red Chilies, Garlic, Onion, Tomato, Vinegar, Soy Sauce, Sugar, Salt, Spices & Condiments, Edible Vegetable Oil, Permitted Preservatives (INS 211, INS 202).",
+    "buy": {
+      "website": "/",
+      "contact": "+91-9876543210",
+      "whatsapp": "https://wa.me/919876543210",
+      "email": "info@example.com",
+      "youtube": "https://youtube.com/samritfood",
+      "linkedin": "https://linkedin.com/company/samritfood"
+    },
+    "feedbackLink": "/feedback"
+  },
+  {
+    "slug": "Kadhai-Paneer",
+    "name": "Kadhai Paneer",
+    "image": "Kadhai_Paneer.png",
+    "price": 249,
+    "originalPrice": 299,
+    "discount": 17,
+    "inStock": true,
+    "rating": 4.7,
+    "description": "Enjoy the rich and aromatic flavors of restaurant-style Kadhai Paneer with our special premix. Made with freshly ground spices, capsicum, tomatoes, and soft paneer cubes, this classic dish is a favorite across India.",
+    "features": [
+      "Authentic dhaba-style taste in just 20 minutes",
+      "Includes freshly ground Kadhai masala",
+      "No artificial colors or preservatives",
+      "Perfect gravy base with onion-tomato blend",
+      "Ideal to pair with naan, roti or paratha"
+    ],
+    "ingredients": "Paneer Cubes (35%), Capsicum, Tomato, Onion, Ginger, Garlic, Kadhai Masala (Coriander Seeds, Red Chili, Cumin), Salt, Edible Vegetable Oil, Fresh Cream, Permitted Preservatives (INS 211, INS 202).",
+    "buy": {
+      "website": "/",
+      "contact": "+91-9876543210",
+      "whatsapp": "https://wa.me/919876543210",
+      "email": "info@example.com",
+      "youtube": "https://youtube.com/samritfood",
+      "linkedin": "https://linkedin.com/company/samritfood"
+    },
+    "feedbackLink": "/feedback"
+  },
+  {
+    "slug": "Multi-Purpose-Gravy",
+    "name": "Multi Purpose Gravy",
+    "image": "Multi_Purpose_Gravy.png",
+    "price": 199,
+    "originalPrice": 249,
+    "discount": 20,
+    "inStock": true,
+    "rating": 4.6,
+    "description": "Our Multi Purpose Gravy premix is your go-to solution for quick and versatile cooking. With a rich onion-tomato base and perfectly balanced spices, it can be used for paneer, vegetables, chicken or even fusion dishes.",
+    "features": [
+      "One gravy – endless dishes (Paneer, Veg, Chicken, Kofta)",
+      "Saves cooking time without compromising taste",
+      "Balanced spices for authentic Indian flavor",
+      "No artificial preservatives or added MSG",
+      "Rich, thick, and restaurant-style texture"
+    ],
+    "ingredients": "Onion, Tomato, Ginger, Garlic, Cashew Paste, Fresh Cream, Garam Masala, Cumin, Coriander Powder, Red Chili Powder, Turmeric, Salt, Edible Vegetable Oil, Permitted Preservatives (INS 211, INS 202).",
+    "buy": {
+      "website": "/",
+      "contact": "+91-9876543210",
+      "whatsapp": "https://wa.me/919876543210",
+      "email": "info@example.com",
+      "youtube": "https://youtube.com/samritfood",
+      "linkedin": "https://linkedin.com/company/samritfood"
+    },
+    "feedbackLink": "/feedback"
+  },
+  {
+    "slug": "Paneer-Butter-Masala",
+    "name": "Paneer Butter Masala",
+    "image": "Paneer_Butter_Masala.png",
+    "price": 259,
+    "originalPrice": 319,
+    "discount": 19,
+    "inStock": true,
+    "rating": 4.9,
+    "description": "Indulge in the rich and creamy Paneer Butter Masala, one of India's most loved dishes. Our premix delivers the perfect combination of butter, cream, tomato, and spices with tender paneer cubes, bringing restaurant flavors straight to your home.",
+    "features": [
+      "Luxurious buttery and creamy texture",
+      "Authentic North Indian flavor",
+      "Made with real butter and cashews",
+      "No artificial preservatives or added colors",
+      "Pairs perfectly with naan, paratha or jeera rice"
+    ],
+    "ingredients": "Paneer Cubes (35%), Tomato, Onion, Ginger, Garlic, Cashew Paste, Fresh Cream, Butter, Garam Masala, Cumin Seeds, Red Chili Powder, Turmeric, Coriander Powder, Salt, Edible Vegetable Oil, Permitted Preservatives (INS 211, INS 202).",
+    "buy": {
+      "website": "/",
+      "contact": "+91-9876543210",
+      "whatsapp": "https://wa.me/919876543210",
+      "email": "info@example.com",
+      "youtube": "https://youtube.com/samritfood",
+      "linkedin": "https://linkedin.com/company/samritfood"
+    },
+    "feedbackLink": "/feedback"
+  },
+  {
+    "slug": "Paneer-Handi",
+    "name": "Paneer Handi",
+    "image": "Paneer_Handi.png",
+    "price": 249,
+    "originalPrice": 299,
+    "discount": 17,
+    "inStock": true,
+    "rating": 4.7,
+    "description": "Paneer Handi is a rich and flavorful North Indian delicacy, cooked in a traditional handi with a creamy tomato-onion gravy, spices, and tender paneer cubes. Perfect for festive meals or family dinners.",
+    "features": [
+      "Authentic handi-style flavor",
+      "Creamy tomato-onion base with rich spices",
+      "No artificial preservatives or colors",
+      "Ready in just 20 minutes",
+      "Perfect with naan, roti or pulao"
+    ],
+    "ingredients": "Paneer Cubes (35%), Onion, Tomato, Ginger, Garlic, Cashew Paste, Fresh Cream, Garam Masala, Coriander Powder, Cumin Seeds, Turmeric, Red Chili Powder, Salt, Edible Vegetable Oil, Permitted Preservatives (INS 211, INS 202).",
+    "buy": {
+      "website": "/",
+      "contact": "+91-9876543210",
+      "whatsapp": "https://wa.me/919876543210",
+      "email": "info@example.com",
+      "youtube": "https://youtube.com/samritfood",
+      "linkedin": "https://linkedin.com/company/samritfood"
+    },
+    "feedbackLink": "/feedback"
+  },
+  {
+    "slug": "Pav-Bhaji",
+    "name": "Pav Bhaji",
+    "image": "Pav_Bhaji.png",
+    "price": 199,
+    "originalPrice": 249,
+    "discount": 20,
+    "inStock": true,
+    "rating": 4.8,
+    "description": "Mumbai’s favorite street food, Pav Bhaji, now made easy at home. A delicious blend of mashed vegetables cooked in butter and signature spices, served with soft butter-toasted pavs.",
+    "features": [
+      "Authentic Mumbai street-style taste",
+      "Rich buttery and spicy flavor",
+      "Quick and easy to prepare at home",
+      "No artificial preservatives or MSG",
+      "Perfect for snacks, parties or dinner"
+    ],
+    "ingredients": "Potato, Tomato, Capsicum, Onion, Green Peas, Ginger, Garlic, Pav Bhaji Masala, Butter, Red Chili Powder, Turmeric, Salt, Edible Vegetable Oil, Permitted Preservatives (INS 211, INS 202).",
+    "buy": {
+      "website": "/",
+      "contact": "+91-9876543210",
+      "whatsapp": "https://wa.me/919876543210",
+      "email": "info@example.com",
+      "youtube": "https://youtube.com/samritfood",
+      "linkedin": "https://linkedin.com/company/samritfood"
+    },
+    "feedbackLink": "/feedback"
+  },
+  {
+    "slug": "Veg-Fried-Rice",
+    "name": "Veg Fried Rice",
+    "image": "Veg_Fried_Rice.png",
+    "price": 179,
+    "originalPrice": 229,
+    "discount": 22,
+    "inStock": true,
+    "rating": 4.5,
+    "description": "Enjoy delicious Indo-Chinese style Veg Fried Rice at home with our easy-to-cook premix. Made with premium basmati rice, dehydrated vegetables, and a perfect spice blend for an authentic restaurant-style taste.",
+    "features": [
+      "Quick and easy – ready in 10 minutes",
+      "Authentic Indo-Chinese flavor",
+      "No artificial preservatives or added MSG",
+      "Made with real dehydrated vegetables",
+      "Perfect for lunch, dinner, or tiffin"
+    ],
+    "ingredients": "Premium Basmati Rice (65%), Carrot, Beans, Cabbage, Capsicum, Onion, Soy Sauce, Salt, Sugar, Spices & Condiments, Edible Vegetable Oil, Permitted Preservatives (INS 211, INS 202).",
+    "buy": {
+      "website": "/",
+      "contact": "+91-9876543210",
+      "whatsapp": "https://wa.me/919876543210",
+      "email": "info@example.com",
+      "youtube": "https://youtube.com/samritfood",
+      "linkedin": "https://linkedin.com/company/samritfood"
+    },
+    "feedbackLink": "/feedback"
+  },
+  {
+    "slug": "Vegetable-Biryani",
+    "name": "Vegetable Biryani",
+    "image": "Vegetable_Biryani.png",
+    "price": 229,
+    "originalPrice": 289,
+    "discount": 21,
+    "inStock": true,
+    "rating": 4.9,
+    "description": "Savor the royal taste of Vegetable Biryani with our aromatic premix. Made with premium basmati rice, whole spices, and real vegetables, this biryani delivers a perfect blend of flavor, aroma, and richness.",
+    "features": [
+      "Authentic Hyderabadi-style veg biryani",
+      "Made with premium basmati rice and whole spices",
+      "Rich aroma with layered flavors",
+      "No artificial preservatives or colors",
+      "Perfect for special occasions and family meals"
+    ],
+    "ingredients": "Premium Basmati Rice (60%), Carrot, Beans, Peas, Cauliflower, Tomato, Onion, Ginger, Garlic, Green Chili, Yogurt, Garam Masala, Whole Spices (Cloves, Cardamom, Bay Leaf, Cinnamon), Saffron Extract, Salt, Edible Vegetable Oil, Permitted Preservatives (INS 211, INS 202).",
+    "buy": {
+      "website": "/",
+      "contact": "+91-9876543210",
+      "whatsapp": "https://wa.me/919876543210",
+      "email": "info@example.com",
+      "youtube": "https://youtube.com/samritfood",
+      "linkedin": "https://linkedin.com/company/samritfood"
+    },
+    "feedbackLink": "/feedback"
+  },
+  {
+    "slug": "Vegetable-Chowmein",
+    "name": "Vegetable Chowmein",
+    "image": "Vegetable_Chowmein.png",
+    "price": 179,
+    "originalPrice": 229,
+    "discount": 22,
+    "inStock": true,
+    "rating": 4.5,
+    "description": "Savor the authentic taste of Indo-Chinese style Vegetable Chowmein. Made with premium noodles, fresh vegetables, and a blend of soy, chili, and garlic, this dish delivers the perfect balance of flavor and texture.",
+    "features": [
+      "Quick and easy to cook – ready in just 10 minutes",
+      "Authentic street-style flavor",
+      "Made with real dehydrated vegetables",
+      "No artificial preservatives or MSG",
+      "Perfect for lunch, dinner, or snacks"
+    ],
+    "ingredients": "Wheat Noodles (65%), Cabbage, Carrot, Capsicum, Onion, Garlic, Ginger, Soy Sauce, Chili Sauce, Salt, Sugar, Edible Vegetable Oil, Permitted Preservatives (INS 211, INS 202).",
+    "buy": {
+      "website": "/",
+      "contact": "+91-9876543210",
+      "whatsapp": "https://wa.me/919876543210",
+      "email": "info@example.com",
+      "youtube": "https://youtube.com/samritfood",
+      "linkedin": "https://linkedin.com/company/samritfood"
+    },
+    "feedbackLink": "/feedback"
+  },
+  {
+    "slug": "Vegetable-Manchurian",
+    "name": "Vegetable Manchurian",
+    "image": "Vegetable_Manchurian.png",
+    "price": 199,
+    "originalPrice": 249,
+    "discount": 20,
+    "inStock": true,
+    "rating": 4.7,
+    "description": "Enjoy the delicious Indo-Chinese favorite, Vegetable Manchurian, at home. Crispy vegetable dumplings tossed in a tangy, spicy, and flavorful sauce, perfect for pairing with fried rice or noodles.",
+    "features": [
+      "Authentic restaurant-style Manchurian",
+      "Crispy veg dumplings with rich gravy",
+      "Made with fresh vegetables and spices",
+      "No artificial colors or MSG",
+      "Perfect Indo-Chinese main course"
+    ],
+    "ingredients": "Cabbage, Carrot, Beans, Capsicum, Onion, Garlic, Ginger, Corn Flour, Soy Sauce, Chili Sauce, Salt, Sugar, Edible Vegetable Oil, Permitted Preservatives (INS 211, INS 202).",
+    "buy": {
+      "website": "/",
+      "contact": "+91-9876543210",
+      "whatsapp": "https://wa.me/919876543210",
+      "email": "info@example.com",
+      "youtube": "https://youtube.com/samritfood",
+      "linkedin": "https://linkedin.com/company/samritfood"
+    },
+    "feedbackLink": "/feedback"
+  },
+  {
+    "slug": "Vegetable-Momos",
+    "name": "Vegetable Momos",
+    "image": "Vegetable_Momos.png",
+    "price": 189,
+    "originalPrice": 239,
+    "discount": 21,
+    "inStock": true,
+    "rating": 4.6,
+    "description": "Relish the Himalayan-style Vegetable Momos filled with fresh veggies and mild spices. Soft, juicy, and flavorful – perfect as a snack or meal with hot chutney.",
+    "features": [
+      "Authentic Himalayan-style veg momos",
+      "Soft outer layer with fresh veggie filling",
+      "No artificial preservatives or MSG",
+      "Easy to steam or pan-fry",
+      "Perfect party or evening snack"
+    ],
+    "ingredients": "Refined Wheat Flour (Maida), Cabbage, Carrot, Onion, Garlic, Ginger, Green Chili, Soy Sauce, Salt, Edible Vegetable Oil, Permitted Preservatives (INS 211, INS 202).",
+    "buy": {
+      "website": "/",
+      "contact": "+91-9876543210",
+      "whatsapp": "https://wa.me/919876543210",
+      "email": "info@example.com",
+      "youtube": "https://youtube.com/samritfood",
+      "linkedin": "https://linkedin.com/company/samritfood"
+    },
+    "feedbackLink": "/feedback"
+  },
+  {
+    "slug": "Veg-Fried-Rice",
+    "name": "Veg Fried Rice",
+    "image": "Veg_Fried_Rice.png",
+    "price": 179,
+    "originalPrice": 229,
+    "discount": 22,
+    "inStock": true,
+    "rating": 4.5,
+    "description": "Enjoy delicious Indo-Chinese style Veg Fried Rice at home with our easy-to-cook premix. Made with premium basmati rice, dehydrated vegetables, and a perfect spice blend for an authentic restaurant-style taste.",
+    "features": [
+      "Quick and easy – ready in 10 minutes",
+      "Authentic Indo-Chinese flavor",
+      "No artificial preservatives or added MSG",
+      "Made with real dehydrated vegetables",
+      "Perfect for lunch, dinner, or tiffin"
+    ],
+    "ingredients": "Premium Basmati Rice (65%), Carrot, Beans, Cabbage, Capsicum, Onion, Soy Sauce, Salt, Sugar, Spices & Condiments, Edible Vegetable Oil, Permitted Preservatives (INS 211, INS 202).",
+    "buy": {
+      "website": "/",
+      "contact": "+91-9876543210",
+      "whatsapp": "https://wa.me/919876543210",
+      "email": "info@example.com",
+      "youtube": "https://youtube.com/samritfood",
+      "linkedin": "https://linkedin.com/company/samritfood"
+    },
+    "feedbackLink": "/feedback"
+  }
+
+]

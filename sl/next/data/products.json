@@ -1,0 +1,550 @@
+[
+  {
+    "label": "Indian Rustic Food",
+    "slug": "Indian-Rustic-Food",
+    "description": "Indian rustic food emphasizes fresh, locally sourced ingredients and simple cooking techniques, often highlighting traditional flavors passed down through generations.",
+    "cuisines":"Indian-rustic-food encompasses a wide array of dishes, often characterized by their use of fresh, local ingredients and traditional cooking methods. These dishes frequently feature hearty flavors and comforting textures, evoking a sense of home and tradition.",
+    "img": "title.jpg",
+    "cities": [
+      {
+      "img": "Dal_Ka_Dulha.webp",
+      "title": "Dal Ka Dulha"
+      },
+      {
+        "img": "Chawal_Ka_Fara.jpg",
+        "title": "Chawal Ka Fara"
+      },
+      {
+        "img": "Nimona.jpg",
+        "title": "Nimona"
+      },
+      {
+        "img": "Rasawa.webp",
+        "title": "Rasawa"
+      },
+      {
+        "img": "Kachalu_Chaat.jpg",
+        "title": "Kachalu Chaat"
+      },
+      {
+        "img": "Dahi_Ka_Chilla.avif",
+        "title": "Dahi Ka Chilla"
+      },
+      {
+        "img": "Bajre_Ki_Roti.jpg",
+        "title": "Bajre Ki Roti"
+      },
+      {
+        "img": "Bathua_Ka_Raita.jpg",
+        "title": "Bathua Ka Raita"
+      }
+    ]
+  },
+  {
+    "label": "Nutrition Consultancy",
+    "slug": "Nutrition-Consultancy",
+    "description": "Nutrition Consultancy is your trusted partner in achieving optimal health through personalized nutrition. We provide expert guidance to help individuals make informed food choices, manage medical conditions, and embrace a balanced lifestyle.",
+    "cuisines":"Our consultancy offers tailored diet plans, lifestyle coaching, and evidence-based nutrition advice for all age groups. Whether your goal is weight loss, managing diabetes, improving gut health, or enhancing athletic performance, our certified nutritionists are here to guide you with practical, sustainable solutions.",
+    "img": "title.jpg",
+    "cities": [
+      {"img": "Biya_Ki_Sabji.webp", "title": "Biya Ki Sabji"},
+      {"img": "Puri_Ki_Lapsi.jpg", "title": "Puri Ki Lapsi"},
+      {"img": "aam-panna.jpg", "title": "Neem Aam Ka Paana"},
+      {"img": "matha_aalu.jpg", "title": "Matha Aloo"}
+
+    ]
+  },
+  {
+    "label": "Indian Immunity Boasting Recipes",
+    "slug": "Indian-Immunity-Boasting-Recipes",
+    "description": "Discover the power of traditional Indian ingredients in boosting your immunity naturally. Rooted in Ayurveda and regional wisdom, these recipes blend taste and health for everyday wellness.",
+    "cuisines":"Indian Immunity-Boosting Recipes feature ingredients like turmeric, ginger, tulsi, amla, garlic, and spices known for their healing properties. From golden milk (haldi doodh) and kadha to moringa sabzi and herbal teas, these dishes are designed to strengthen your immune system while keeping your meals flavorful and wholesome.",
+    "img": "title.webp",
+    "cities": [
+      {
+        "img": "Jaggery_Amla_Murbba.webp",
+        "title": "Jaggery Amla Murbba"
+      },
+      {
+        "img": "Dal_Palak_Shorba.jpg",
+        "title": "Dal Palak Shorba"
+      },
+      {
+        "img": "Chana_Ghughari.jpg",
+        "title": "Chana Ghughari"
+      },
+      {
+        "img": "Turmeric_Hony_Milk.webp",
+        "title": "Turmeric Hony Milk"
+      },
+      {
+        "img": "Tulsi_Aloevera_Sharbat.jpg",
+        "title": "Tulsi Aloevera Sharbat"
+      },
+      {
+        "img": "Kokum_Sol_Khadi.jpg",
+        "title": "Kokum Sol Khadi"
+      },
+      {
+        "img": "Banana_Daliya.jpg",
+        "title": "Banana Daliya"
+      },
+      {
+        "img": "Moringa_Ki_Sabji.webp",
+        "title": "Moringa Ki Sabji"
+      }
+    ]
+  },
+  {
+    "label": "Indian Heart Healthy Recipes",
+    "slug": "Indian-Heart-Healthy-Recipes",
+    "description": "Promote a healthy heart the Indian way with wholesome recipes crafted to support cardiovascular wellness. Enjoy the richness of Indian cuisine with ingredients that are as good for your heart as they are for your taste buds.",
+    "cuisines":"Indian Heart-Healthy Recipes focus on low-oil cooking, high-fiber ingredients, and nutrient-rich superfoods like oats, millets, garlic, flax seeds, lentils, and leafy greens. These dishes are carefully curated to help manage cholesterol, blood pressure, and overall heart health—without compromising on flavor. Think bhuna oats khichdi, palak dal, grilled tandoori fish, and more!",
+    "img": "title.webp",
+    "cities": [
+      {
+        "img": "Moong_Dal_Khichdi.jpg",
+        "title": "Moong Dal Khichdi"
+      },
+      {
+        "img": "Vegitable_Daliya.jpg",
+        "title": "Vegitable Daliya"
+      },
+      {
+        "img": "Moong_Dal_Palak_Cheela.webp",
+        "title": "Moong Dal Palak Cheela"
+      },
+      {
+        "img": "Tandoori_Masala_Mushroom.webp",
+        "title": "Tandoori Masala Mushroom"
+      },
+      {
+        "img": "Grilled_Masala_Fish.jpg",
+        "title": "Grilled Masala Fish"
+      },
+      {
+        "img": "Tandoori_Chicken.jpg",
+        "title": "Tandoori Chicken"
+      },
+      {
+        "img": "Dal_Palak.jpg",
+        "title": "Dal Palak"
+      },
+      {
+        "img": "Masala_Chaas.webp",
+        "title": "Masala Chaas"
+      }
+    ]
+  },
+  {
+    "label": "Indian Weight Loss Food Recipes",
+    "slug": "Indian-Weight-Loss-Food-Recipes",
+    "description": "Achieve your fitness goals with flavorful and nutritious Indian recipes tailored for weight loss. These meals are light, satisfying, and crafted to support fat-burning and portion control—without giving up on taste.",
+    "cuisines":"Indian Weight Loss Food Recipes combine traditional ingredients with modern nutritional insights. Enjoy dishes like moong dal chilla, quinoa upma, vegetable millet khichdi, low-oil sabzis, and detox drinks. High in fiber, protein-rich, and low in unhealthy fats, these recipes help you stay full longer, boost metabolism, and support sustainable weight management.",
+    "img": "title.jpg",
+    "cities": [
+      {
+        "img": "Moong_Dal_Cheela.webp",
+        "title": "Moong Dal Cheela"
+      },
+      {
+        "img": "Tandoori_Soya_Chaap.webp",
+        "title": "Tandoori Soya Chaap"
+      },
+      {
+        "img": "Tandoori_Fish_Tikka.jpg",
+        "title": "Tandoori Fish Tikka"
+      },
+      {
+        "img": "Lassoni_Palak_Corn_Bhurji.jpg",
+        "title": "Lassoni Palak Corn Bhurji"
+      },
+      {
+        "img": "Tandoori_Mushroom_Tikka.webp",
+        "title": "Tandoori Mushroom Tikka"
+      },
+      {
+        "img": "Besan_Halwa_In_Jaggery_Pwd.jpg",
+        "title": "Besan Halwa In Jaggery Pwd"
+      },
+      {
+        "img": "Soya_Nuts_Proteen_Bar.jpg",
+        "title": "Soya Nuts Proteen Bar"
+      },
+      {
+        "img": "Roasted_Makhana_Chaat.webp",
+        "title": "Roasted Makhana Chaat"
+      }
+    ]
+  },
+  {
+    "label": "Indian Gluten Free Dite Food Recipe",
+
+    "slug": "Indian-Gluten-Free-Dite-Food-Recipe",
+
+    "description": "Indian gluten-free diet recipes focus on naturally gluten-free ingredients like rice, lentils, chickpea flour, millet, and fresh vegetables, offering a rich blend of spices and regional flavors suitable for gluten-sensitive individuals.",
+
+    "cuisines":"Discover a variety of delicious and healthy Indian gluten-free recipes that cater to celiac or gluten-intolerant diets. From savory dishes like Besan Chilla, Dhokla, and Ragi Dosa to sweet treats like Kheer and Coconut Ladoo, these recipes use traditional, wholesome ingredients such as gram flour, rice, millets, and legumes—completely free from wheat, barley, and rye. Perfect for maintaining a balanced, flavorful Indian diet without compromising on taste or tradition.",
+
+    "img": "title.jpg",
+
+    "cities": [
+      {
+        "img": "Turmeric.jpg",
+        "title": "Bombay Potatoes"
+      },
+      {
+        "img": "Antipasto_Platter.jpg",
+        "title": "Antipasto Platter"
+      },
+      {
+        "img": "Weelicious.jpg",
+        "title": "Weelicious"
+      },
+      {
+        "img": "Sweet_Orange.jpg",
+        "title": "Sweet Orange"
+      },
+      {
+        "img": "San_Antonio.png",
+        "title": "San Antonio"
+      },
+      {
+        "img": "Tripadvisor.jpg",
+        "title": "Tripadvisor"
+      },
+      {
+        "img": "Anipasto.cms",
+        "title": "Anipasto"
+      },
+      {
+        "img": "Honey_Cake.jpg",
+        "title": "Honey Cake"
+      }
+    ]
+  },
+  {
+    "label": "Indian Lactic Free Desserts",
+
+    "slug": "Indian-Lactic-Free-Desserts",
+
+    "description": "Indian lactose-free desserts are made without dairy products like milk, cream, or ghee, using plant-based alternatives and naturally dairy-free ingredients to create traditional sweets that are safe for lactose-intolerant individuals.",
+
+    "cuisines":"Explore a range of delicious Indian desserts crafted without any dairy, perfect for those with lactose intolerance or following a dairy-free lifestyle. From Coconut Barfi made with coconut milk to Dates and Nuts Ladoo, Jaggery-Sweetened Kheer with almond milk, and Vegan Halwa, these recipes offer all the traditional richness and flavor without milk, cream, or ghee. Using ingredients like almond milk, coconut milk, jaggery, dates, and dry fruits, these treats are both indulgent and gentle on the stomach.",
+
+    "img": "title.jpg",
+    
+    "cities": [
+      {
+        "img": "Moong_Dal_Halwa.jpg",
+        "title": "Moong Dal Halwa"
+      },
+      {
+        "img": "Suji_Halwa.jpg",
+        "title": "Suji Halwa"
+      },
+      {
+        "img": "Sweet_Potato_Gulab_Jamun.webp",
+        "title": "Sweet Potato Gulab Jamun"
+      },
+      {
+        "img": "Jalebi.jpg",
+        "title": "Jalebi"
+      },
+      {
+        "img": "Almond_Milk_Rava_Kesari.jpg",
+        "title": "Almond Milk Rava Kesari"
+      },
+      {
+        "img": "Paruppu_Payasam.jpg",
+        "title": "Paruppu Payasam"
+      },
+      {
+        "img": "Ahe_Ka_Sheera.jpg",
+        "title": "Ahe Ka Sheera"
+      },
+      {
+        "img": "Moti_Choor_Ladoo.jpg",
+        "title": "Moti Choor Ladoo"
+      }
+    ]
+  },
+  {
+    "label": "Indian Eatable Raw Foods",
+
+    "slug": "Indian-Eatable-Raw-Foods",
+
+    "description": "Indian eatable raw foods are natural, unprocessed ingredients like fruits, vegetables, nuts, seeds, and certain sprouted legumes, often consumed for their high nutritional value and digestive benefits in holistic diets.",
+
+    "cuisines":"Indian raw foods form a vital part of traditional and modern health-conscious diets. These include fresh fruits like bananas, papaya, and mangoes; vegetables such as cucumber, carrots, and tomatoes; and nutrient-rich items like sprouted moong, soaked almonds, dates, coconut, and flaxseeds. Often enjoyed as salads, smoothies, chutneys, or snacks, these raw foods support detoxification, aid digestion, and boost immunity, aligning with Ayurvedic and natural food principles.",
+
+    "img": "title.webp",
+    
+    "cities": [
+      {
+        "img": "Kuchumbri_Salad.jpg",
+        "title": "Kuchumbri Salad"
+      },
+      {
+        "img": "Sprouted_Salad.jpg",
+        "title": "Sprouted Salad"
+      },
+      {
+        "img": "Beetroot_Banana_Smoothie.webp",
+        "title": "Beetroot Banana Smoothie"
+      },
+      {
+        "img": "Mango_Lassi.jpg",
+        "title": "Mango Lassi"
+      },
+      {
+        "img": "Dried_Fruits.jpg",
+        "title": "Dried Fruits"
+      },
+      {
+        "img": "Fresh_Fruit_Salad.jpeg",
+        "title": "Fresh Fruit Salad"
+      },
+      {
+        "img": "Haldi_Milk.jpg",
+        "title": "Haldi Milk"
+      },
+      {
+        "img": "Cucumber_Raita.jpg",
+        "title": "Cucumber Raita"
+      }
+    ]
+  },
+  {
+    "label": "Indian Healthy Meals",
+
+    "slug": "Indian-Healthy-Meals",
+
+    "description": "Indian healthy meals combine balanced nutrition with traditional flavors, emphasizing whole grains, legumes, vegetables, and spices to support wellness without compromising on taste.",
+
+    "cuisines":"Indian healthy meals are rooted in age-old culinary traditions and Ayurveda, offering a variety of wholesome options like Khichdi, Vegetable Dalia, Moong Dal with Brown Rice, Roti with Sabzi, and Idli with Sambar. These meals prioritize nutrient-dense ingredients such as lentils, whole grains, seasonal vegetables, and healthy fats like mustard or coconut oil. Rich in fiber, protein, and antioxidants, they promote good digestion, sustained energy, and overall wellness. Perfect for weight management, diabetes-friendly diets, or simply clean eating.",
+
+    "img": "title.jpg",
+    
+    "cities": [
+      {
+        "img": "Dal_Chawal.jpg",
+        "title": "Dal Chawal"
+      },
+      {
+        "img": "Rajma_Chawal.jpg",
+        "title": "Rajma Chawal"
+      },
+      {
+        "img": "Cholla_Chawal.jpg",
+        "title": "Cholla Chawal"
+      },
+      {
+        "img": "Khicdhi_Dahi.jpg",
+        "title": "Khicdhi Dahi"
+      },
+      {
+        "img": "Multigrain_Khichdi.jpg",
+        "title": "Multigrain Khichdi"
+      },
+      {
+        "img": "Raggi_Idli_Coconuts.jpg",
+        "title": "Raggi Idli Coconuts"
+      },
+      {
+        "img": "Tandoori_Soya_Chap_Roll.jpg",
+        "title": "Tandoori Soya Chap Roll"
+      },
+      {
+        "img": "Tawa_Fry_Fish.webp",
+        "title": "Tawa Fry Fish"
+      }
+    ]
+  },
+  {
+    "label": "Indian Kids Lunch Box Ideas",
+
+    "slug": "Indian-Kids-Lunch-Box-Ideas",
+
+    "description": "Indian kids' lunch box ideas focus on fun, tasty, and nutritious meals that are easy to eat, balanced in nutrients, and appeal to young taste buds, ensuring energy and concentration through the school day.",
+
+    "cuisines":"Preparing a lunchbox for kids can be exciting with a mix of colorful, healthy, and delicious Indian dishes. From vegetable paratha rolls, idli with chutney, and paneer-stuffed chapati pockets to mini uthappams, poha, and fruity curd rice, these meals are packed with flavor and essential nutrients. Designed to be easy to handle and digest, these lunchbox ideas ensure variety, encourage healthy eating habits, and help avoid processed snacks. They're perfect for busy mornings and picky eaters alike!",
+
+    "img": "title.webp",
+    
+    "cities": [
+      {
+        "img": "Masala_Puri_Lemon_Pickle.jpg",
+        "title": "Masala Puri Lemon Pickle"
+      },
+      {
+        "img": "Vegetable_Pulao.jpg",
+        "title": "Vegetable Pulao"
+      },
+      {
+        "img": "Aloo_Sandwich.webp",
+        "title": "Aloo Sandwich"
+      },
+      {
+        "img": "Idli_With_Coconet_Chutney.jpg",
+        "title": "Idli With Coconet Chutney"
+      },
+      {
+        "img": "Bharwa_Aloo_Kachori.webp",
+        "title": "Bharwa Aloo Kachori"
+      },
+      {
+        "img": "Vegetable_Nuts_Uttapam.jpg",
+        "title": "Vegetable Nuts Uttapam"
+      },
+      {
+        "img": "Dahi_Suji_Cheela.jpg",
+        "title": "Dahi Suji Cheela"
+      },
+      {
+        "img": "Malai_Fruit_Sandwich.jpg",
+        "title": "Malai Fruit's Sandwich"
+      }
+    ]
+  },
+  {
+    "label": "Indian Quick Easy Meal",
+
+    "slug": "Indian-Quick-Easy-Meal",
+
+    "description": "Indian quick and easy meals are simple, time-saving dishes made with minimal ingredients and effort—perfect for busy schedules without compromising on authentic flavor.",
+
+    "cuisines":"Indian quick & easy meals offer fast yet flavorful options ideal for breakfast, lunch, or dinner. Popular dishes include Upma, Poha, Masala Omelette, Tamarind Rice, Besan Chilla, and One-Pot Khichdi. These recipes typically use pantry staples like rice, lentils, semolina, and basic spices, and can be made in under 30 minutes. Perfect for working professionals, students, or anyone looking for fuss-free cooking that doesn’t sacrifice taste or nutrition.",
+
+    "img": "title.jpg",
+    
+    "cities": [
+      {
+        "img": "dalia.jpg",
+        "title": "Daliya"
+      },
+      {
+        "img": "Vegetable_Khichdi.jpg",
+        "title": "Vegetable Khichdi"
+      },
+      {
+        "img": "Poha.webp",
+        "title": "Poha"
+      },
+      {
+        "img": "Dal_And_Rice.jpg",
+        "title": "Dal And Rice"
+      },
+      {
+        "img": "Egg_Roll.jpg",
+        "title": "Egg Roll"
+      },
+      {
+        "img": "Curd_Rice.jpg",
+        "title": "Curd Rice"
+      },
+      {
+        "img": "Rava_Dosa.jpg",
+        "title": "Rava Dosa"
+      },
+      {
+        "img": "Besan_Ka_Cheela.jpg",
+        "title": "Besan Ka Cheela"
+      }
+    ]
+  },
+  {
+    "label": "Indian Healthy Salads",
+
+    "slug": "Indian-Healthy-Salads",
+
+    "description": "Indian healthy salads are nutrient-rich, flavorful combinations of fresh vegetables, sprouts, fruits, herbs, and spices that promote wellness and complement traditional meals.",
+
+    "cuisines":"Indian healthy salads go beyond basic greens, incorporating local, seasonal ingredients and bold flavors. Popular choices include Sprouted Moong Salad, Kachumber (cucumber-onion-tomato mix), Chana Chaat, Beetroot-Carrot Salad, and Fruit Chaat. Dressed with lemon, rock salt, and spices like chaat masala or cumin, these salads are rich in fiber, vitamins, and antioxidants. They're ideal as light meals, detox options, or vibrant sides that add crunch, color, and health to any plate.",
+
+    "img": "title.jpg",
+    
+    "cities": [
+      {
+        "img": "Aloo_Chana_Chaat.jpg",
+        "title": "Aloo Chana Chaat"
+      },
+      {
+        "img": "paneer-tikka-skewers.jpg",
+        "title": "Tandoori Shashlik Paneer Tikka Chaat"
+      },
+      {
+        "img": "Pea-Salad-Recipe.jpg",
+        "title": "Roasted Peanut Pea Salad"
+      },
+      {
+        "img": "Coconut-String-Beans-Blog.jpg",
+        "title": "Beans Salad Dessecated Coconut"
+      },
+      {
+        "img": "MintMangoSalad.webp",
+        "title": "Mint Mango Salad"
+      },
+      {
+        "img": "Caesar-Salad-Roast-Chicken.webp",
+        "title": "Roasted Butter Chicken Salad"
+      },
+      {
+        "img": "onion-salad.jpg",
+        "title": "Chaat Ka Lachha Salad"
+      },
+      {
+        "img": "Corn_Spinach_Salad.jpg",
+        "title": "Corn Spinach Salad"
+      }
+    ]
+  },
+  {
+    "label": "World's Soups",
+
+    "slug": "World's-Soups",
+
+    "description": "Soups from around the world reflect diverse culinary traditions—ranging from light broths to hearty stews—made with local ingredients, cultural spices, and traditional cooking methods.",
+
+    "cuisines":"Soups are a universal comfort food, found in every culture with unique regional flavors. From Tom Yum in Thailand and Miso Soup in Japan to French Onion Soup, Italian Minestrone, Moroccan Harira, Russian Borscht, and Mexican Tortilla Soup, each bowl tells a story. Whether creamy, spicy, clear, or chunky, these soups offer warmth, nutrition, and taste. They can serve as appetizers, meals, or remedies, and often highlight a nation’s culinary identity through herbs, broths, grains, and vegetables.",
+
+    "img": "title.jpg",
+    
+    "cities": [
+      {
+        "img": "summer-gazpacho.webp",
+        "title": "Gozpacho (Spain)"
+      },
+      {
+        "img": "Harira.jpg",
+        "title": "Harira (Morocco)"
+      },
+      {
+        "img": "Mulligatawny.jpg",
+        "title": "Mulligatawny (India)"
+      },
+      {
+        "img": "Laksa.jpg",
+        "title": "Laksa (Singapore)"
+      },
+      {
+        "img": "Yayla_Corbasi.jpg",
+        "title": "Yayla Corbasi (Turkey)"
+      },
+      {
+        "img": "Mines_Trone.jpg",
+        "title": "Mines Trone (Italy)"
+      },
+      {
+        "img": "Spicy-tom-yum-soup.jpg",
+        "title": "Tom Yum (Thailand)"
+      },
+      {
+        "img": "tortilla-soup.jpg",
+        "title": "Tortilla (Mexico)"
+      }
+    ]
+  }
+
+
+]

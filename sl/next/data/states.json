@@ -1,0 +1,644 @@
+[
+  {
+    "label": "Uttar Pradesh",
+    "slug": "Uttar-Pradesh",
+    "img": "Kannur.jpg",
+    "description": "Famous for bold spices, slow-cooked gravies and unique textures.",
+    "recipes": [
+      "Stuffed flatbread with chutney",
+      "Smoked chicken with pickled onions",
+      "Sweet rice pudding with saffron",
+      "Vegetable pilaf with raita"
+    ],
+    "cuisines":"Braj, Awadhi, Kannuaji, Kauravi, Bundeli, Bagheli and Bhojpuri are main subtypes of cuisine of the state.",
+    "cities": [
+      {
+        "img": "Braj.png",
+        "title": "Braj"
+      },
+      {
+        "img": "Awadhi.png",
+        "title": "Awadhi"
+      },
+      {
+        "img": "Kannuji.png",
+        "title": "Kannauji"
+      },
+      {
+        "img": "Kaurvi.png",
+        "title": "Kaurvi"
+      },
+      {
+        "img": "Bhulendi.png",
+        "title": "Bundeli"
+      },
+      {
+        "img": "Bagheli.png",
+        "title": "Bagheli"
+      },
+      {
+        "img": "Bhojpuri.png",
+        "title": "Bhojpuri"
+      },
+      {
+        "img": "Mughlai.png",
+        "title": "Mughlai"
+      }
+    ]
+  },
+  {
+    "label": "Punjabi",
+    "slug": "punjab",
+    "img": "bathinda.png",
+    "description": "Traditional dishes passed through generations with love.",
+    "recipes": [
+      "Vegetable pilaf with raita",
+      "Grilled fish with mustard paste",
+      "Sweet rice pudding with saffron",
+      "Fried dumplings in yogurt sauce"
+    ],
+   
+    "cuisines":"Punjab is famous for its rich and diverse cuisine, known for its robust flavors and generous use of butter, cream, and ghee. Some of the most popular dishes include Butter Chicken, Chole Bhature, and Sarson da Saag with Makki di Roti. Other notable dishes are Dal Makhani, Amritsari Kulcha, and various tandoori items.",
+    "cities": [
+      {
+        "title": "Punjabi",
+        "img": "patiala.avif"
+      }
+    ]
+  },
+  {
+    "label": "Rajasthani",
+    "slug": "Rajasthan",
+    "img": "Jhalawar.jpg",
+    "description": "Famous for bold spices, slow-cooked gravies and unique textures.",
+    "recipes": [
+      "Grilled fish with mustard paste",
+      "Fried dumplings in yogurt sauce",
+      "Chickpea curry with fried bread",
+      "Sweet rice pudding with saffron"
+    ],
+    "cuisines":"Signature Rajasthani dishes include dal baati churma, panchratna dal, papad ro saag, ker sangri, and gatte ro saag. It is also known for its snacks like bikaneri bhujia, mirchi bada and kanda kachauri.",
+    "cities": [
+      {
+        "title": "Rajasthani",
+        "img": "jodhpur.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Sikkim",
+    "slug": "Sikkim",
+    "img": "West_Sikkim.jpg",
+    "description": "Home to vibrant street food and royal kitchens alike.",
+    "recipes": [
+      "Stuffed flatbread with chutney",
+      "Sweet rice pudding with saffron",
+      "Grilled fish with mustard paste",
+      "Chickpea curry with fried bread"
+    ],
+    "cuisines":"Sikkimese food is largely based on rice, culinary vegetables from jungle like Ningro (Fern), Nakima (Wild Lily), Baas ko Tusa (Bamboo-Shoot), Cheuw (Mushrooms), etc.",
+    "cities": [
+      {
+        "title": "Nepali",
+        "img": "East_sikkim.jpeg"
+      },
+      {
+        "title": "Tibetan",
+        "img": "West_Sikkim.jpg"
+      },
+      {
+        "title": "Native Lepcha",
+        "img": "North_Sikkim.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Tamil Nadu",
+    "slug": "Tamil-Nadu",
+    "img": "Madurai.jpg",
+    "description": "Traditional dishes passed through generations with love.",
+    "recipes": [
+      "Chickpea curry with fried bread",
+      "Stuffed flatbread with chutney",
+      "Spicy lentil curry with rice",
+      "Fried dumplings in yogurt sauce"
+    ],
+    "cuisines":"Several varieties like saada dosai, kal dosai, Paper roast, muttai dosai, neer dosai, rava dosai, raagi dosai and paasi paruppu dosai are prominently available in Tamil Nadu. Vadai is a crispy donut shaped spicy dish usually served along with idlis.",
+    "cities": [
+      {
+        "title": "Najil Naadu",
+        "img": "najil_naadu.cms"
+      },
+      {
+        "title": "Kongu Naadu",
+        "img": "Kongu-Naadu.jpg"
+      },
+      {
+        "title": "Madurai",
+        "img": "Madurai.jpg"
+      },
+      {
+        "title": "Thanjavur",
+        "img": "Thajavur.avif"
+      }
+    ]
+  },
+  {
+    "label": "Tripura",
+    "slug": "Tripura",
+    "img": "North_Tripura.jpg",
+    "description": "Traditional dishes passed through generations with love.",
+    "recipes": [
+      "Stuffed flatbread with chutney",
+      "Chickpea curry with fried bread",
+      "Smoked chicken with pickled onions",
+      "Grilled fish with mustard paste"
+    ],
+    "cuisines":"Tripuri meal have a prominent stew dish known as Berma Bwtwi. These stews are prepared from different vegetables ingredients with the flavouring of fermented fish Berma.",
+    "cities": [
+      {
+        "title": "Tripuri",
+        "img": "Dhalai.avif"
+      }
+    ]
+  },
+  {
+    "label": "Uttarakhand",
+    "slug": "Uttaranchal",
+    "img": "Naini_Tal.jpg",
+    "description": "Traditional dishes passed through generations with love.",
+    "recipes": [
+      "Chickpea curry with fried bread",
+      "Sweet rice pudding with saffron",
+      "Grilled fish with mustard paste",
+      "Stuffed flatbread with chutney"
+    ],
+    "cuisines":"Some popular dishes of Uttarakhand cuisine are: Rabri (that made with Jhongora (shyama ka chawal) & Chaas (butter milk) adding leaves of Radish.) Khadi or jhwāi (made with Curd or buttermilk) Arsa (made with rice and jaggery)",
+    "cities": [
+      {
+        "title": "Garhwali",
+        "img": "Almora.jpg"
+      },
+      {
+        "title": "Kumaoni",
+        "img": "Naini_Tal.jpg"
+      }
+    ]
+  },
+  {
+    "label": "West Bengali",
+    "slug": "West-Bengal",
+    "img": "Kurnool.jpg",
+    "description": "Home to vibrant street food and royal kitchens alike.",
+    "recipes": [
+      "Stuffed flatbread with chutney",
+      "Chickpea curry with fried bread",
+      "Spicy lentil curry with rice",
+      "Grilled fish with mustard paste"
+    ],
+    "cuisines":"West Bengal is renowned for its diverse and delicious Bengali cuisine, characterized by a blend of sweet and savory flavors, and a strong emphasis on fish and rice. Some of the most famous dishes include Ilish Macher Jhol (Hilsa fish curry), Shukto (mixed vegetable curry), Aloo Dom (potato curry), Luchi (deep-fried bread), and various sweets like Rasgulla and Mishti Doi. ",
+    "cities": [
+      {
+        "title": "Bengali",
+        "img": "Bankura.webp"
+      }
+    ]
+  },
+  {
+    "label": "Kerala",
+    "slug": "Kerala",
+    "img": "Kannur.jpg",
+    "description": "Fusion of mountain herbs and earthy cooking traditions.",
+    "recipes": [
+      "Chickpea curry with fried bread",
+      "Grilled fish with mustard paste",
+      "Smoked chicken with pickled onions",
+      "Fried dumplings in yogurt sauce"
+    ],
+    "cuisines":"Kerala's cuisine is renowned for its unique blend of flavors, utilizing coconut, spices, and seafood extensively. Popular dishes include Puttu and Kadala Curry, Appam with Stew, Kerala Fish Fry, and Thalassery Biryani. The cuisine is also known for its vegetarian Sadhya, a grand feast served on special occasions. ",
+    "cities": [
+      {
+        "title": "Malabar",
+        "img": "Thiruvananthapuram.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Odisha",
+    "slug": "Orissa",
+    "img": "Sambal.jpg",
+    "description": "Traditional dishes passed through generations with love.",
+    "recipes": [
+      "Sweet rice pudding with saffron",
+      "Grilled fish with mustard paste",
+      "Spicy lentil curry with rice",
+      "Smoked chicken with pickled onions"
+    ],
+    "cuisines":"Dalma, the most popular vegetarian dish from Odisha is always a part of authenticate Odia Thali (plate with a complete meal). Not only Thali, people relish this high-protein delicacy with almost everything starting from breakfast to dinner. Dalma-chakuli, Dalma-rice, Dalma-pitha are few combinations to name.",
+    "cities": [
+      {
+        "title": "Odia",
+        "img": "Puri.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Nagaland",
+    "slug": "Nagaland",
+    "img": "Kohima.jpg",
+    "description": "Traditional dishes passed through generations with love.",
+    "recipes": [
+      "Vegetable pilaf with raita",
+      "Stuffed flatbread with chutney",
+      "Fried dumplings in yogurt sauce",
+      "Sweet rice pudding with saffron"
+    ],
+    "cuisines":"Anishi are fermented taro leaves made into patties and then smoked over the fire or sun dried. It is an Ao Naga delicacy. Galho also known as Zawo, a common Angami/Chakhesang Naga delicacy, is a mix rice dish made from a mixture of rice, vegetables and various meats. Mesü is a meat dish cooked with its blood.",
+    "cities": [
+      {
+        "title": "Naga",
+        "img": "Wokha.avif"
+      }
+    ]
+  },
+  {
+    "label": "Mizoram",
+    "slug": "Mizoram",
+    "img": "Lunglei.jpg",
+    "description": "Traditional dishes passed through generations with love.",
+    "recipes": [
+      "Stuffed flatbread with chutney",
+      "Grilled fish with mustard paste",
+      "Sweet rice pudding with saffron",
+      "Spicy lentil curry with rice"
+    ],
+    "cuisines":"The staple food of most of the Mizo people is rice, with meat and vegetables served on the side, ranging from the homely bai, a simple vegetable stew, non veg stew with sesame, garlic, onion and herbs.",
+    "cities": [
+      {
+        "title": "Mizo",
+        "img": "Aizawl.webp"
+      }
+    ]
+  },
+  {
+    "label": "Meghalaya",
+    "slug": "Meghalaya",
+    "img": "East_Khasi_Hills.jpg",
+    "description": "Home to vibrant street food and royal kitchens alike.",
+    "recipes": [
+      "Spicy lentil curry with rice",
+      "Vegetable pilaf with raita",
+      "Grilled fish with mustard paste",
+      "Chickpea curry with fried bread"
+    ],
+    "cuisines":"Meghalaya's cuisine is known for its variety of meat dishes, especially pork, and its use of local ingredients like bamboo shoots and fermented soybeans. Some popular dishes include Jadoh, Dohneiiong, Pumaloi, and Tungrymbai. ",
+    "cities": [
+      {
+        "title": "Meghalaya",
+        "img": "West_Khasi_Hills.png"
+      }
+    ]
+  },
+  {
+    "label": "Manipur",
+    "slug": "Manipur",
+    "img": "Tamenglong.jpg",
+    "description": "Aromatic curries and hearty meals from diverse landscapes.",
+    "recipes": [
+      "Chickpea curry with fried bread",
+      "Vegetable pilaf with raita",
+      "Smoked chicken with pickled onions",
+      "Sweet rice pudding with saffron"
+    ],
+    "cuisines":"Manipuri cuisine is heavily influenced by the region's agrarian and fishing traditions. The staple food of Manipuri cuisine is rice, which is often served with a variety of meat, fish, and vegetable dishes.",
+    "cities": [
+      {
+        "title": "Manipuri",
+        "img": "Senapati.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Maharashtra",
+    "slug": "Maharashtra",
+    "img": "Kolhapur.jpg",
+    "description": "Fusion of mountain herbs and earthy cooking traditions.",
+    "recipes": [
+      "Spicy lentil curry with rice",
+      "Fried dumplings in yogurt sauce",
+      "Grilled fish with mustard paste",
+      "Chickpea curry with fried bread"
+    ],
+    "cuisines":"In many metropolitan areas, including Mumbai and Pune, fast food is popular. The most-popular forms are bhaji, vada pav, misalpav and pav bhaji. More-traditional dishes are sabudana khichadi, pohe, upma, sheera and panipuri.",
+    "cities": [
+      {
+        "title": "Marathi",
+        "img": "Nagpur.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Haryana",
+    "slug": "Haryana",
+    "img": "Rohtak.jpg",
+    "description": "Home to vibrant street food and royal kitchens alike.",
+    "recipes": [
+      "Sweet rice pudding with saffron",
+      "Smoked chicken with pickled onions",
+      "Vegetable pilaf with raita",
+      "Chickpea curry with fried bread"
+    ],
+    "cuisines":"Kadhi is a Haryana dish. Cattle being common in Haryana, dairy products are a common component of its cuisine. Specific regional dishes include kadhi, pakora, besan masala roti, bajra aloo roti, churma, kheer, bathua raita, methi gajar, singri ki sabzi, and tomato chutney.",
+    "cities": [
+      {
+        "title": "Haryanvi",
+        "img": "Hisar.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Gujarat",
+    "slug": "Gujarat",
+    "img": "Nagpur.jpg",
+    "description": "Fusion of mountain herbs and earthy cooking traditions.",
+    "recipes": [
+      "Chickpea curry with fried bread",
+      "Fried dumplings in yogurt sauce",
+      "Sweet rice pudding with saffron",
+      "Smoked chicken with pickled onions"
+    ],
+    "cuisines":"Gujarat's cuisine is renowned for its vegetarian dishes, diverse flavors, and use of both sweet and savory ingredients. Some of the most popular dishes include Dhokla, Thepla, Khandvi, Undhiyu, and Fafda-Jalebi. ",
+    "cities": [
+      {
+        "title": "Gujarati",
+        "img": "Vadodara.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Goa",
+    "slug": "Goa",
+    "img": "Puri.jpg",
+    "description": "Traditional dishes passed through generations with love.",
+    "recipes": [
+      "Spicy lentil curry with rice",
+      "Fried dumplings in yogurt sauce",
+      "Stuffed flatbread with chutney",
+      "Smoked chicken with pickled onions"
+    ],
+    "cuisines":"Source Goan fish curry or the Xitti Kodi is the staple diet of every Goan making it a famous food of Goa. The Goan fish curry is loaded with various spices along with coconut. Raw mango is also used to give the dish a tangy flavour. The main ingredients of the dish are a decent-sized Pomfret and raw mango.",
+    "cities": [
+      {
+        "title": "Goan",
+        "img": "Ponda.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Karnataka",
+    "slug": "Karnataka",
+    "img": "Shimoga.jpg",
+    "description": "Rich regional flavors with cultural heritage and festive dishes.",
+    "recipes": [
+      "Stuffed flatbread with chutney",
+      "Fried dumplings in yogurt sauce",
+      "Sweet rice pudding with saffron",
+      "Chickpea curry with fried bread"
+    ],
+    "cuisines":"Dishes that originated in Karnataka but have become popular outside the state include idli, rava idli, and Mysore masala dosa. Other Karnataka cuisine items include: Avalakki - Flattened parboiled rice cooked with spices. In Karnataka avalakki can be eaten with majjige or Gojju.",
+    "cities": [
+      {
+        "title": "Kannada",
+        "img": "Bagalkot.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Assam",
+    "slug": "Assam",
+    "img": "Shimla.jpg",
+    "description": "Rich regional flavors with cultural heritage and festive dishes.",
+    "recipes": [
+      "Spicy lentil curry with rice",
+      "Fried dumplings in yogurt sauce",
+      "Vegetable pilaf with raita",
+      "Smoked chicken with pickled onions"
+    ],
+    "cuisines":"Some popular Assamese dishes include fish curry, fish fry, bamboo shoots fry, and dail (a traditional Assamese dish made from fish and vegetables). The food is generally mild in flavor and not very spicy, with a generous use of ginger, garlic, and chili peppers.",
+    "cities": [
+      {
+        "title": "Assamese",
+        "img": "Sonitpur.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Arunachal",
+    "slug": "Arunachal-Pradesh",
+    "img": "Vidisha.jpg",
+    "description": "Traditional dishes passed through generations with love.",
+    "recipes": [
+      "Stuffed flatbread with chutney",
+      "Spicy lentil curry with rice",
+      "Grilled fish with mustard paste",
+      "Sweet rice pudding with saffron"
+    ],
+    "cuisines":"Some popular Arunachali dishes include Apong (rice beer), bamboo shoots fry, smoked meat, fish and wild game meat, and traditional stews. The food is known for its spicy and tangy flavors, with a generous use of ginger, garlic, and chili peppers.",
+    "cities": [
+      {
+        "title": "Arunachali",
+        "img": "Kurung_Kumey.png"
+      }
+    ]
+  },
+  {
+    "label": "Andhra",
+    "slug": "Andhra-Pradesh",
+    "img": "Tumkur.webp",
+    "description": "Home to vibrant street food and royal kitchens alike.",
+    "recipes": [
+      "Chickpea curry with fried bread",
+      "Fried dumplings in yogurt sauce",
+      "Stuffed flatbread with chutney",
+      "Sweet rice pudding with saffron"
+    ],
+    "cuisines":"Andhra Pradesh is known for its vibrant and spicy cuisine, characterized by a rich blend of flavors and textures. Key dishes include Hyderabadi Biryani, a world-renowned Mughlai rice preparation, and a variety of vegetarian and non-vegetarian delicacies featuring fresh seafood and locally sourced ingredients. ",
+    "cities": [
+      {
+        "title": "Coastal Andhra",
+        "img": "Anantapur.jpg"
+      },
+      {
+        "title": "Rayalaseema",
+        "img": "Warangal.jpg"
+      },
+      {
+        "title": "Telangana",
+        "img": "Vishakhapatnam.jpg"
+      },
+      {
+        "title": "Hyderabadi",
+        "img": "Kurnool.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Bihari",
+    "slug": "Bihar",
+    "img": "Samastipur.jpg",
+    "description": "Fusion of mountain herbs and earthy cooking traditions.",
+    "recipes": [
+      "Stuffed flatbread with chutney",
+      "Chickpea curry with fried bread",
+      "Vegetable pilaf with raita",
+      "Fried dumplings in yogurt sauce"
+    ],
+    "cuisines":"Bihar is famous for its diverse and flavorful cuisine. The most renowned dish is Litti Chokha, a baked wheat-flour cake filled with sattu (roasted gram flour) and spices, served with mashed vegetables like eggplant and tomatoes. Other popular dishes include Sattu Paratha, Khaja, Thekua, Balushahi, Malpua, and Tilkut. ",
+    "cities": [
+      {
+        "title": "Bihari",
+        "img": "Samastipur.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Chhattisgarh",
+    "slug": "Chhattisgarh",
+    "img": "Thiruvananthapuram.jpg",
+    "description": "Fusion of mountain herbs and earthy cooking traditions.",
+    "recipes": [
+      "Stuffed flatbread with chutney",
+      "Sweet rice pudding with saffron",
+      "Spicy lentil curry with rice",
+      "Smoked chicken with pickled onions"
+    ],
+    "cuisines":"The five popular foods include chila (rice pancake), faraa (rice dumplings), muthia (savory rice and flour dish), tilgur (sweet made with sesame and jaggery), and dubki kadi (spicy curry with gram flour dumplings).",
+    "cities": [
+      {
+        "title": "Chhattisgarhi",
+        "img": "Bilaspur.webp"
+      }
+    ]
+  },
+  {
+    "label": "Jharkhand",
+    "slug": "Jharkhand",
+    "img": "Uttarkashi.jpg",
+    "description": "Aromatic curries and hearty meals from diverse landscapes.",
+    "recipes": [
+      "Smoked chicken with pickled onions",
+      "Stuffed flatbread with chutney",
+      "Sweet rice pudding with saffron",
+      "Grilled fish with mustard paste"
+    ],
+    "cuisines":"Jharkhand has a variety of famous foods, but Dhuska is particularly well-known as a popular snack and breakfast item. Other notable dishes include Litti Chokha, Malpua, Handia (a rice beer), and Til Barfi. ",
+    "cities": [
+      {
+        "title": "Jharkhand",
+        "img": "Ranchi.webp"
+      }
+    ]
+  },
+  {
+    "label": "Madhya Pradesh",
+    "slug": "Madhya-Pradesh",
+    "img": "Jabalpur.jpg",
+    "description": "Traditional dishes passed through generations with love.",
+    "recipes": [
+      "Stuffed flatbread with chutney",
+      "Fried dumplings in yogurt sauce",
+      "Vegetable pilaf with raita",
+      "Grilled fish with mustard paste"
+    ],
+    "cuisines":"Madhya Pradesh boasts a diverse cuisine with influences from Mughlai, Rajasthani, and Malwi traditions. Some of the most famous dishes include Bhopali Gosht Korma, Poha-Jalebi, Dal Bafla, Bhutte ka Kees, Seekh Kebabs, and Malpua. ",
+    "cities": [
+      {
+        "title": "Malwa",
+        "img": "Vidisha.jpg"
+      },
+      {
+        "title": "Nimar",
+        "img": "Ashoknagar.jpg"
+      },
+      {
+        "title": "Bagelkhand",
+        "img": "Jabalpur.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Himachal",
+    "slug": "Himachal-Pradesh",
+    "img": "Mandi.jpg",
+    "description": "Fusion of mountain herbs and earthy cooking traditions.",
+    "recipes": [
+      "Stuffed flatbread with chutney",
+      "Sweet rice pudding with saffron",
+      "Chickpea curry with fried bread",
+      "Vegetable pilaf with raita"
+    ],
+    "cuisines":"Himachal Pradesh boasts a variety of unique and delicious dishes. Some of the most famous include Madra, a flavorful dish made with chickpeas or vegetables cooked in yogurt and spices, and Chha Gosht, a lamb curry simmered in a gravy of gram flour and yogurt.",
+    "cities": [
+      {
+        "title": "Pahari",
+        "img": "Kinnaur.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Kashmiri",
+    "slug": "Jammu-and-Kashmir",
+    "img": "Doda.webp",
+    "description": "Rich regional flavors with cultural heritage and festive dishes.",
+    "recipes": [
+      "Smoked chicken with pickled onions",
+      "Sweet rice pudding with saffron",
+      "Chickpea curry with fried bread",
+      "Grilled fish with mustard paste"
+    ],
+
+    "cuisines":"Dum Olav or Dum Aaloo, one of the most famous dishes of Kashmiri food. Dum Aaloo is cooked with yoghurt, ginger powder, fennel and other hot spices to give it a unique flavour and aroma. You can have it with chapatis or naan to get the most out of this all time favourite and popular Kashmiri cuisine dish.",
+    "cities": [
+      {
+        "title": "Kashmiri Pandit",
+        "img": "Rajauri.jpg"
+      },
+      {
+        "title": "Kashmiri Muslim",
+        "img": "Punch.webp"
+      },
+      {
+        "title": "Dogri",
+        "img": "Doda.webp"
+      },
+      {
+        "title": "Ladakhi / Balti",
+        "img": "Kargil.jpg"
+      }
+    ]
+  },
+  {
+    "label": "Telangana",
+    "slug": "Telangana",
+    "img": "Telangana.jpg",
+    "description": "Telangana food is known for its spicy, tangy, and aromatic flavors, heavily influenced by the Deccan Plateau and local ingredients like gongura (sorrel leaves), tamarind, and a robust blend of spices such as red chili, mustard, cumin, and peanuts.",
+         "recipes": [
+        "Hyderabadi Biryani",
+        "Sarangapani Sambar",
+        "Sakinalu (crispy rice snack)",
+        "Kodi Pulusu (spicy chicken curry)"
+      ],
+
+      "cuisines": "Telangana cuisine is known for its bold, spicy, and tangy flavors, often centered around millet, rice, tamarind, and red chilies. Popular dishes like Hyderabadi Biryani, Kodi Pulusu, and vegetarian specialties highlight the region’s love for rich gravies, tangy chutneys, and hearty accompaniments. The food is rustic, robust, and deeply rooted in the state’s cultural traditions.",
+    "cities": [
+      {
+        "title": "Telugu",
+        "img": "Telugu.jpg"
+      },
+      {
+        "title": "Hyderabadi",
+        "img": "Hyderabadi.jpg"
+      }
+    ]
+  }
+]
